@@ -6,7 +6,7 @@
     "wikidata_id": "Q115478681",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Polite_Society_(film)"
   },
-  "coverage_sha256": "390002609d52070722bac92b7dce6df84454099c2554a219ff6dbc9c61db3a19",
+  "coverage_sha256": "44aac15abe7e41c9522b781e60ea4956c0de8deec3a535780ce78c345dfbfe2c",
   "generated_at": "2026-08-31T22:59:45.501675+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/polite-society-data-lt-1080p.webp": "101c9dadbf642bc48e26760975c8c8c7baba56adfd5c62ee214844d004a12be6",
     "docs/itemized/figures/polite-society-downloads-by-day-day.svg": "4d1db6608233633adceb91d9453a2021f3525b4d531c8e0a3ccbf60be46e9681",
     "docs/itemized/figures/polite-society-downloads-by-week-polite-society-week.svg": "eb14cdfeb43d3e11d77267f9131247b256ff63da26034eb3a598f37c549b2f15",
-    "docs/itemized/polite-society-sample-cache-audit.md": "9aa65264446c47cd87605b06da2cf68075ac15e1e0a02a4612c36f598f6d5559",
+    "docs/itemized/polite-society-sample-cache-audit.md": "e5a170e4cefe72e4f09b694dbe02219240b1e28e496799d88edd9b667e8d64e3",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

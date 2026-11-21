@@ -6,7 +6,7 @@
     "wikidata_id": "Q112740398",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Changeling_(TV_series)"
   },
-  "coverage_sha256": "ae6f8e14fff39829ba4d40a77672981e6e0691884f58c620c8bba3f3f8863f7b",
+  "coverage_sha256": "689fad232ffabeb2c9a4e8b57a243deb67d3acd37742f43374b5019d620a5672",
   "generated_at": "2026-08-31T18:57:08.670227+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "changeling-108",
   "published_files": {
     "data/csv/bytes/changeling-108-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "90a95029d9efd33787bef8a38d5ef968db4c366561906e4b61f51e1a3289b1a2",
-    "docs/itemized/changeling-108-sample-cache-audit.md": "e7744cb3250badc8e6b68b966e0f017518a69b9e46ff8827f513f1a7fe07711c",
+    "docs/itemized/changeling-108-sample-cache-audit.md": "7ab4f22bd09b32c30cb4ea77afaa676c2f57fd78ead91ef4c3fd99aee70f7921",
     "docs/itemized/figures/changeling-108-carto-4k.webp": "44a69afb4500d22586a0f79b4d82bcad0beb0f7b8c3fe538a914bc23a4155c88",
     "docs/itemized/figures/changeling-108-carto.png": "e94371dfcb47036dee4774f6312c74326971504cc70808057a7d780e78109a3a",
     "docs/itemized/figures/changeling-108-cumulative-detail-btiha-itemized-by-bytes.svg": "a64db070c2f137a65268e21a2534437169f733dd603543524a9f120ebdd4f6dc",

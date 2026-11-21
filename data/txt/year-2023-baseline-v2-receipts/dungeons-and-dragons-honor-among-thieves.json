@@ -6,7 +6,7 @@
     "wikidata_id": "Q105554572",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons:_Honor_Among_Thieves"
   },
-  "coverage_sha256": "7feb1b764c64ee132ea7cbd14c45b58f5d5299418c194ab600f3117a5f007017",
+  "coverage_sha256": "f3f5d0e297a7099b6f05255fdf02f0eeb9daf82b243e06ac0b27697c7a8e0dc9",
   "generated_at": "2026-08-31T19:27:49.850035+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "dungeons-and-dragons-honor-among-thieves",
   "published_files": {
     "data/csv/bytes/dungeons-and-dragons-honor-among-thieves-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "08f7413dcbf162d9ad08680e71e4b38b6e8666aa4dae1ea12c88835dce81635d",
-    "docs/itemized/dungeons-and-dragons-honor-among-thieves-sample-cache-audit.md": "b21a4646126c78e21812c44e8ef8bd2f5eae0a0c5bf02cd7998576e1c09eca50",
+    "docs/itemized/dungeons-and-dragons-honor-among-thieves-sample-cache-audit.md": "edb9b2d05bcf2b7b9fdb10690243463ef7545a6d56b2bb9c3626e03e4dc39687",
     "docs/itemized/figures/dungeons-and-dragons-honor-among-thieves-carto-4k.webp": "efffbaf6cbab906a2b6f4dae1430db944a30dee003818934e4679f7875ae4d73",
     "docs/itemized/figures/dungeons-and-dragons-honor-among-thieves-carto.png": "a93aa960f17d5d660bb046a6f494babf4fdd0b1b7f6a9340a12a7a41c8400b8d",
     "docs/itemized/figures/dungeons-and-dragons-honor-among-thieves-cumulative-detail-btiha-itemized-by-bytes.svg": "5d624920c3cab8387e827d1b548ddcb34791d5aeb460566e4a08d93f89bd02f3",

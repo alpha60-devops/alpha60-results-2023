@@ -6,7 +6,7 @@
     "wikidata_id": "Q112761982",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Bear_(TV_series)"
   },
-  "coverage_sha256": "3cf7b99705971301c8905c2d8587c4c49bc6507e01ec81b2ecbcbf12147a01cf",
+  "coverage_sha256": "04f23be47bceaba1a70137b2d5b703dd1e762a49c92ca57ec5851927d30c49c9",
   "generated_at": "2026-08-31T17:27:27.229451+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "bear-02",
   "published_files": {
     "data/csv/bytes/bear-02-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "5bce5e68f71ccdf18069a74c636fa37e21a076dabbd9972a08f102cec9c27530",
-    "docs/itemized/bear-02-sample-cache-audit.md": "16282382e367b0aa4b41c6fbbdb273db8063b2885c6cd762a6514ac1357c6299",
+    "docs/itemized/bear-02-sample-cache-audit.md": "d28bb9537eac470f88e8d0a153d871af2ab73574e6c9def296be7081ce62eb94",
     "docs/itemized/figures/bear-02-carto-4k.webp": "18eb74274e7a1c0ee3ad107cfa18cea8d01abc1ecdedc56f211c58f2c7fc7548",
     "docs/itemized/figures/bear-02-carto.png": "bdad830acffb47c59fb60a692f25664c900d9066771996e676474b7e6d1495c8",
     "docs/itemized/figures/bear-02-cumulative-detail-btiha-itemized-by-bytes.svg": "8796581ee317bb41a4d49410e678675ffdfdd643e06b8bbe662371ad5d9e1cf6",

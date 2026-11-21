@@ -6,7 +6,7 @@
     "wikidata_id": "Q89414035",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Outer_Banks_(TV_series)"
   },
-  "coverage_sha256": "2fd22fe518028d792f2f6cd8308d34d94d78f8992e5f9de6fd7868c18fbf9375",
+  "coverage_sha256": "677ccdbe1aa6c4ce51199af23ce13cc0154f307dfec7de31bb5fcef2f57f3188",
   "generated_at": "2026-08-31T22:57:33.451659+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/outer-banks-03-data-lt-1080p.webp": "288eeebcd325ccfa307b1a61b87ed422db40610c638a460a11c1a626c6bd7533",
     "docs/itemized/figures/outer-banks-03-downloads-by-day-day.svg": "62af112e99705290ed04eb4766ffe219a7c10916efcca3725ec85e8cd82bcb77",
     "docs/itemized/figures/outer-banks-03-downloads-by-week-outer-banks-03-week.svg": "66f66741d4fd2e6a90ba9371bfc421a20849273c31b84c20cab5879c1cd58ff4",
-    "docs/itemized/outer-banks-03-sample-cache-audit.md": "921f30a25854b34d550b8f1269cba6affa15cb8c672096b0416bc784d9861948",
+    "docs/itemized/outer-banks-03-sample-cache-audit.md": "bfa9efba9a7faa91d0cc1307da44cafc59b0ad420cd5c4d160f254ae1f4bcb7c",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

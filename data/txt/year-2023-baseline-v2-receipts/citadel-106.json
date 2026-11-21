@@ -6,7 +6,7 @@
     "wikidata_id": "Q107125190",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Citadel_(TV_series)"
   },
-  "coverage_sha256": "311677bb7fa1831844c8e6607af2b6f3c29234c587b06be844130eee06f88640",
+  "coverage_sha256": "d3e0ca136cd35808aeb829d12798ef08b6a5c2e3215b86f9e729801ec19a427a",
   "generated_at": "2026-08-31T19:00:55.482593+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "citadel-106",
   "published_files": {
     "data/csv/bytes/citadel-106-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "847f9c5544bef9c9aeb4c4111df1344948df57b84bb94ccc606b509e6c5518f4",
-    "docs/itemized/citadel-106-sample-cache-audit.md": "3da1dc0ca25e74d3018c237d55b4cb8509838142be716f15f2b162e3a4d8a0d5",
+    "docs/itemized/citadel-106-sample-cache-audit.md": "96f19bfff75c3fb9c078d07f7320f45b7cea218bed9b44fd690021fc2624c8bd",
     "docs/itemized/figures/citadel-106-carto-4k.webp": "f0682a1d74b08ec0e849047ee71eef0579604bf9436b5c931a9ebc824c940b41",
     "docs/itemized/figures/citadel-106-carto.png": "e5282e7a7f46380d6c2217af586af78392a6623c5b02d06112936de811df17e6",
     "docs/itemized/figures/citadel-106-cumulative-detail-btiha-itemized-by-bytes.svg": "d9f43b274d226cc1dd76596633a725e20f458c062c3e9ad916330c9db7ff84db",

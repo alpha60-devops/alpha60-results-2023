@@ -6,7 +6,7 @@
     "wikidata_id": "Q122899426",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Blue_Eye_Samurai"
   },
-  "coverage_sha256": "f7f8b8b60e2a7a3e801115b494cb1d33d595b085c52e6966de4cc5104034c1ee",
+  "coverage_sha256": "e506ef17d18e05ae2e19817e798edac09589b4af461e5cd0aa1721152f84196f",
   "generated_at": "2026-08-31T18:54:04.477969+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "blue-eye-samurai-01",
   "published_files": {
     "data/csv/bytes/blue-eye-samurai-01-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "d088e0c90d5987868266253181832febbfcd5e6295bd2448e069e67b802bee7d",
-    "docs/itemized/blue-eye-samurai-01-sample-cache-audit.md": "269d7bc8d1364c675abbaeab47f482787a592438726f7d08bb207fe9dd5fa57e",
+    "docs/itemized/blue-eye-samurai-01-sample-cache-audit.md": "e87eb306759e437400525c2493b34c256dda37fdbff813d5e85fc52ca6e8581e",
     "docs/itemized/figures/blue-eye-samurai-01-carto-4k.webp": "54fdb20fce768a4614eba60f02ccd58156386df17719aba4255820bae6a72070",
     "docs/itemized/figures/blue-eye-samurai-01-carto.png": "bfbc94e100d02f95f8a7be5837880b157599f61df33026fb0f27a9e2fd229030",
     "docs/itemized/figures/blue-eye-samurai-01-cumulative-detail-btiha-itemized-by-bytes.svg": "13ee687f5cbfbaea5eb4f8c6c4865b2b3c7653223c616013f26309418766a05c",

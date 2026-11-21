@@ -6,7 +6,7 @@
     "wikidata_id": "Q110938071",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Consultant_(TV_series)"
   },
-  "coverage_sha256": "c0b3ccf0e8d8622ec2920b15f826bda87915b548a22ccd18b1a4c8bba1919c28",
+  "coverage_sha256": "b7845fddde9a883c2599f9657caf38d073ec7f9a2da3ed6ff25c13af42cf407d",
   "generated_at": "2026-08-31T19:03:17.517680+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "consultant-01",
   "published_files": {
     "data/csv/bytes/consultant-01-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "6669cb9ac698d8f9f4dbaa8a84ea7b109e3988915787077ab9305ffb4aafb964",
-    "docs/itemized/consultant-01-sample-cache-audit.md": "f86c1c9274cb639dd7963a04f9fb537e41b11a8b71e5fce02e4cf6bec24b91f2",
+    "docs/itemized/consultant-01-sample-cache-audit.md": "71cefee999a3ad8709411f391e3cb1c3524269d1627bb102a446d99ad82adadc",
     "docs/itemized/figures/consultant-01-carto-4k.webp": "cdb5c5157a38db2bb047b4ae4cdd822e766a2bd0387bbe0468f0df9fecd07446",
     "docs/itemized/figures/consultant-01-carto.png": "8f1d066cb973a26e8d1d763c3c31b6740efa0317ccb9256f6537a4a1f8ca878a",
     "docs/itemized/figures/consultant-01-cumulative-detail-btiha-itemized-by-bytes.svg": "3e87de5f828d7e3065e4fb30043c6037e996915556614cf2cdea0901d61eb5b2",

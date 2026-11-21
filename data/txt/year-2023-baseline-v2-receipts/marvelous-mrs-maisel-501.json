@@ -6,7 +6,7 @@
     "wikidata_id": "Q30634329",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Marvelous_Mrs._Maisel"
   },
-  "coverage_sha256": "aae25a656d342c7cc11494a73ba24bab109dd4001f5375c7b0de0b0539544848",
+  "coverage_sha256": "a7d3557518427466b4d0c49380f7b6de7c9d54e08e6468cf4dfced9628d26dae",
   "generated_at": "2026-08-31T21:12:40.226097+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/marvelous-mrs-maisel-501-data-lt-1080p.webp": "ff262c8dcabd536ecebb828508fed1047215873cdce052c189c157d15b71d61f",
     "docs/itemized/figures/marvelous-mrs-maisel-501-downloads-by-day-day.svg": "4b5e362dda5d3ea57c3fe869b83104c760b896b741e6215d22ac1089af986a14",
     "docs/itemized/figures/marvelous-mrs-maisel-501-downloads-by-week-marvelous-mrs-maisel-501-week.svg": "e2c11924f183f90e1bb0a2eb433e86914d5b7d9ba5205df2763054341c96da17",
-    "docs/itemized/marvelous-mrs-maisel-501-sample-cache-audit.md": "fadffdbf985a3183b4cbf81ed665ad6761046eb2ff348e75b0909e68731059f6",
+    "docs/itemized/marvelous-mrs-maisel-501-sample-cache-audit.md": "fe9509e22c776d33edc5b944f736125fbd5525aaa5b3bcb629f4919720b96d9e",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

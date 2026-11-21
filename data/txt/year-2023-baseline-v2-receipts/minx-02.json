@@ -6,7 +6,7 @@
     "wikidata_id": "Q106742079",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Minx_(TV_series)"
   },
-  "coverage_sha256": "751d74b3163d492ea6941566ddcd710bab7fed070b9c45245c014ebd372582f4",
+  "coverage_sha256": "1876639378c8ef199c6696c9a619bb6011e196d2845d87d632dd531f0efea25b",
   "generated_at": "2026-08-31T21:15:53.060900+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/minx-02-data-lt-1080p.webp": "63073f361cfe9adf7be1e7aab54ec61dca0eeef46d75ffa4289f77e6bc9f9b38",
     "docs/itemized/figures/minx-02-downloads-by-day-day.svg": "f9da8bf50b636d4c28477a41ed65f59df19c0f462b500dd70755b54364913d2c",
     "docs/itemized/figures/minx-02-downloads-by-week-minx-02-week.svg": "9bd22ef011a141135009411d6dfdab21268db02935851105e9f368b22f9bed44",
-    "docs/itemized/minx-02-sample-cache-audit.md": "9921b01d43766fc956a59354bb37bdedf0d2b8bc0b74cc141d4a20085e3e0ad7",
+    "docs/itemized/minx-02-sample-cache-audit.md": "a8f792b95ea01d952e261cf026ab9cc9add518f108774a3adb8e62a01e5f497e",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

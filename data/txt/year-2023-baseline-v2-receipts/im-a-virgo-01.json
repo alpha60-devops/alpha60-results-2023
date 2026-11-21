@@ -6,7 +6,7 @@
     "wikidata_id": "Q117743183",
     "wikipedia_url": "https://en.wikipedia.org/wiki/I%27m_a_Virgo"
   },
-  "coverage_sha256": "6a69b2465f9cc5ded1f1868169d0191ce1326c3439282886a74d2b3572d8d3c0",
+  "coverage_sha256": "98b883a661c4140623537105856f26f72be926404149dea420da2e196588fe44",
   "generated_at": "2026-08-31T20:45:16.768633+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/im-a-virgo-01-data-lt-1080p.webp": "95485497fc489e1cf1d967f99af9c35ba4f6c14184e1cc4d3acab4be3ccce387",
     "docs/itemized/figures/im-a-virgo-01-downloads-by-day-day.svg": "6d284e95b6bb96b3390d2a510a5b4441145076ff6585313a857e7d0be0746705",
     "docs/itemized/figures/im-a-virgo-01-downloads-by-week-im-a-virgo-01-week.svg": "28d567ee94b020e7934e827e9cd25b48b3951b746ffa02c68b65084b936b7305",
-    "docs/itemized/im-a-virgo-01-sample-cache-audit.md": "1d7bec99fb6185aa8a59b23ca2a38f9ed95aa07123fc9d9ed62e6ac8f704e422",
+    "docs/itemized/im-a-virgo-01-sample-cache-audit.md": "4834b67cb44a492d4e4ae342d4a2465c7b92581cef1daa83a38b265fe8da1bb1",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

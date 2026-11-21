@@ -6,7 +6,7 @@
     "wikidata_id": "Q112131897",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Hijack_(TV_series)"
   },
-  "coverage_sha256": "6173bc348678a6dbb80b4047f4608f79915aa3e673c8df2e17e9508d0e989667",
+  "coverage_sha256": "650d9a701fe8b5f9830939b8deb77ea82bfcfe14f1a8f27163d6bbfdbfd8c76a",
   "generated_at": "2026-08-31T20:42:01.559229+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/hijack-101-data-lt-1080p.webp": "61ff342c1e024acb2da2b61a9d670264b9dff4d47a0b2dc664b870bc7259c983",
     "docs/itemized/figures/hijack-101-downloads-by-day-day.svg": "c839e92aaa64efaca2cd8227ab00e374ae00b2e106434801483d86c981e57140",
     "docs/itemized/figures/hijack-101-downloads-by-week-hijack-101-week.svg": "2f817b02ea917d0bb91987bea43c501c531105044783ad8ed4929bbf47d81eba",
-    "docs/itemized/hijack-101-sample-cache-audit.md": "22e5b8c9b30312c4752124554bafe3fe6c825df57a90c7cd135591e4efa5a941",
+    "docs/itemized/hijack-101-sample-cache-audit.md": "911916ac073e9729d755b43d96f960a342d861d38e8dc1c31b31e0cb814e0245",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q108372670",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Power_(TV_series)"
   },
-  "coverage_sha256": "0da3c9b89e15b7843643ca9c003f97f9e8e2054bd722225d523396cfd3c5547e",
+  "coverage_sha256": "7b845326a80e9828f7d1a16f9a21df721ab1a3eb39b465588bb013c045ec1dd9",
   "generated_at": "2026-08-31T21:24:52.817848+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/power-109-data-lt-1080p.webp": "65ac596c96ee96f744481cca3d4613f282d79de8d29a9943d453930292f25ecb",
     "docs/itemized/figures/power-109-downloads-by-day-day.svg": "c19c7a0cb0403ddcb720910ea4f0215c546d966ab90987bf94bfdfbea163afa5",
     "docs/itemized/figures/power-109-downloads-by-week-power-109-week.svg": "cebe7f157f5ad38dddc790b110453f497105febc86b1329fbea31b375f6d57b5",
-    "docs/itemized/power-109-sample-cache-audit.md": "c521b9cd390458b9d1e378ecdcb8c0376ee6369ac25e5dc6070d9187f27ef86f",
+    "docs/itemized/power-109-sample-cache-audit.md": "3f5e736f446fd181f64c0dbb4d1580166cbe6be1fc4613f56cfb5adad97b3249",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

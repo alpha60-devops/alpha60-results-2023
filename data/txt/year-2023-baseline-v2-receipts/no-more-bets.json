@@ -6,7 +6,7 @@
     "wikidata_id": "Q121438250",
     "wikipedia_url": "https://en.wikipedia.org/wiki/No_More_Bets"
   },
-  "coverage_sha256": "59d2edeeef2df67b1d2a7d4c4d8c0cc563fa22499c010516706302fdba76a57f",
+  "coverage_sha256": "2b06394e05fa0d9ee75ff8f44738d463fd982016733cfa576ce67bce1a367272",
   "generated_at": "2026-08-31T21:46:57.733171+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/no-more-bets-data-lt-1080p.webp": "ad92f451bad8e1bedde8510d7379b6451a5f0a3a6d34bdb66e398661733db143",
     "docs/itemized/figures/no-more-bets-downloads-by-day-day.svg": "7606fbe1439435126c06e417191362cc4b5e670332ae15de17338175786ca672",
     "docs/itemized/figures/no-more-bets-downloads-by-week-no-more-bets-week.svg": "0df6bc245c49bc04f6dfe185e4ad9cd58311970f201367faa8f30abe085edbdf",
-    "docs/itemized/no-more-bets-sample-cache-audit.md": "0a1278c8d6ba4c1d373f5901211f2ff3baf88f74345c9616727e1d6f6eafbcac",
+    "docs/itemized/no-more-bets-sample-cache-audit.md": "be0734ee391d5db3d636a30f4893d3762e2e0b6db477f6fd531c1cdf2666f5e9",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

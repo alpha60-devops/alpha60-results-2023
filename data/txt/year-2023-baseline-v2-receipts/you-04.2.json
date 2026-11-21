@@ -6,7 +6,7 @@
     "wikidata_id": "Q39082126",
     "wikipedia_url": "https://en.wikipedia.org/wiki/You_(TV_series)"
   },
-  "coverage_sha256": "1d95f4b6f972a3c1b5aad634ccfc6fd4855650839b8256d60818a92d299e0b4b",
+  "coverage_sha256": "b6f9f472a3f04f50c396ed9bb77628c3c4f4dacd04b21e2bfe40e6cdaf9e2970",
   "generated_at": "2026-09-01T00:26:45.811359+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/you-04.2-data-ge-1080p.webp": "c9c39c70e0843c0330482a89f1fc76b961af461467a4569db2e45b327f86ffb6",
     "docs/itemized/figures/you-04.2-data-lt-1080p-4k.webp": "b81399d0356ee1e2bab11bb4fb458ccbc9ad57c6650e5b76a6cb3b5062bcd59e",
     "docs/itemized/figures/you-04.2-data-lt-1080p.webp": "3be4903c0cf681b2a90da5e0b543c8680fe6ed201bf7a2a6c14f9eeb63ac8880",
-    "docs/itemized/you-04.2-sample-cache-audit.md": "bc9ab020650e30b79095ba4693113074a582624895baa92171d810f17f6362db",
+    "docs/itemized/you-04.2-sample-cache-audit.md": "8cbde0cf924693850c493569d7aae48155eda98f98694a16d5902f052f612e95",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

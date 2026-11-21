@@ -6,7 +6,7 @@
     "wikidata_id": "Q29226331",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3"
   },
-  "coverage_sha256": "43a4bc4551d7298ed87e99c598055171ad805e8f45e395559f8c808b7ef5fa37",
+  "coverage_sha256": "22312ad5b8d1644824b9da1d429a018624ac8ec8faad12b8b6ed8afe6658fa2a",
   "generated_at": "2026-08-31T20:33:47.735720+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/guardians-of-the-galaxy-3-data-lt-1080p.webp": "825dbe9f1b80b53ef0b0b1694e36c832dd69429916b784218d184992be2eb196",
     "docs/itemized/figures/guardians-of-the-galaxy-3-downloads-by-day-day.svg": "6bf75879f25776d5fd56c0b70f4013322acc4b16e88441614f62acd2a1b13f66",
     "docs/itemized/figures/guardians-of-the-galaxy-3-downloads-by-week-guardians-of-the-galaxy-3-week.svg": "f9dd21106a5a77708c451950b087d30064858c1d63ed9a089f03f5b5721bc344",
-    "docs/itemized/guardians-of-the-galaxy-3-sample-cache-audit.md": "398fe6a18aa8d9c4da56fd4d24df57b38d483f5453802108ef56af82e15a33b7",
+    "docs/itemized/guardians-of-the-galaxy-3-sample-cache-audit.md": "cbfd544001f1a911f45c8201981219e5118c146eabef1ef4eaa6644034ae2a7a",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

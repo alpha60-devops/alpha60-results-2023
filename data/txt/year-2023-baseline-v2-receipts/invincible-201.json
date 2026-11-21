@@ -6,7 +6,7 @@
     "wikidata_id": "Q55614601",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Invincible_(TV_series)"
   },
-  "coverage_sha256": "6688964fda0df1d15d1ef3939b681db9fc9789081fddd796e836d5f8db701afe",
+  "coverage_sha256": "cba717e251373addd42e2243f8c6d1e6f7c24a775a8aa78da1acfd80beedddc0",
   "generated_at": "2026-08-31T20:50:16.284729+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/invincible-201-data-lt-1080p.webp": "98392c63260441e5dc59604d49087006e968886aff97ef98c88e39a502faec41",
     "docs/itemized/figures/invincible-201-downloads-by-day-day.svg": "b597a2d2806f61c43223da00a2dc277dc9d8a5cd74116140c96a645adb0e6994",
     "docs/itemized/figures/invincible-201-downloads-by-week-invincible-201-week.svg": "fc791aaa862bd6aee3097af22ae5162de70a45e356ef5de12a34b0bdf0dd8564",
-    "docs/itemized/invincible-201-sample-cache-audit.md": "e778e3c0ad3618aaa165f95decb2300723aec1f765543fb9b5d9e7128a46b4f8",
+    "docs/itemized/invincible-201-sample-cache-audit.md": "7ade45d033958d870b81ee3219acc7d6de86ee02a093ac7ec60258a48dfea7b2",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

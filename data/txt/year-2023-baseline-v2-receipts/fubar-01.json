@@ -6,7 +6,7 @@
     "wikidata_id": "Q114566520",
     "wikipedia_url": "https://en.wikipedia.org/wiki/FUBAR_(TV_series)"
   },
-  "coverage_sha256": "b96200fe58c1ea0fa003e851398f6eedd04e5b6272fcd5fba721f1a970625659",
+  "coverage_sha256": "7f92e74ffe0aca0397fe6f3793982e66a78b965aa8b4fc1028f643a0cb25238d",
   "generated_at": "2026-08-31T19:50:48.272877+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/fubar-01-data-lt-1080p.webp": "86a604f890e8b5483acdac3c2b00c3e38170fdb712e050b183c1954fdd0c277d",
     "docs/itemized/figures/fubar-01-downloads-by-day-day.svg": "12b63cbaa6394a4997d8c5d1f58b4c9203c15a7ec8c82da66ad0f97027960942",
     "docs/itemized/figures/fubar-01-downloads-by-week-fubar-01-week.svg": "d9f5c3a768e766181885dfe42ba5467d50e9c0472e505e0d4210f199616940de",
-    "docs/itemized/fubar-01-sample-cache-audit.md": "deaaf4b34eeb37f4180480af1a2ee56c1885ffa272c9b730645f3d9e68466f51",
+    "docs/itemized/fubar-01-sample-cache-audit.md": "5b94d98605c34ddf1042136c708984ddb0d775f484fb450c49c0ba53b0355ea8",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

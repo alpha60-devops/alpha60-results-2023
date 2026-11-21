@@ -6,7 +6,7 @@
     "wikidata_id": "Q104153367",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_Ahsoka"
   },
-  "coverage_sha256": "52f5e03968c91894bed1230d3e3c40ba23439bbbd82e16f468f2a3eecba5a894",
+  "coverage_sha256": "4a6c36c1cafbd4a2128f844f6a75dc0e1b475afda5ddf6219951e4cdf5e7b7ae",
   "generated_at": "2026-08-31T17:00:39.376809+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "ahsoka-101",
   "published_files": {
     "data/csv/bytes/ahsoka-101-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "92fb52251cab6256f7d8c7d9e8cc5d13da62b8dce7779c7a3970202fe629890f",
-    "docs/itemized/ahsoka-101-sample-cache-audit.md": "281ceb47ffa31be6c380810d274c58da8a0029f8d327d41216517a67c92991b8",
+    "docs/itemized/ahsoka-101-sample-cache-audit.md": "2f5f7dada930cb67bfab7386e524a4eaf9558df5926685a51c8bc5a664f70efd",
     "docs/itemized/figures/ahsoka-101-carto-4k.webp": "c0c1ea66efdf29f541d731052a51b2ffb0918757bebae0a3644f7f39e64aa161",
     "docs/itemized/figures/ahsoka-101-carto.png": "bf5f5e116cdda56be944550e5ced45b545619973c5bb83388cb41a51cf75a756",
     "docs/itemized/figures/ahsoka-101-cumulative-detail-btiha-itemized-by-bytes.svg": "d5e73f2c1a4c4f5245d58707905cfd8136a8df4f414d1efe988a358820ef1440",

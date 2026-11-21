@@ -6,7 +6,7 @@
     "wikidata_id": "Q87131973",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)"
   },
-  "coverage_sha256": "23c046957d9aeeeba84444cc2e1e1130a2289b035de279f3ee8ffb104bcb611f",
+  "coverage_sha256": "c1d74578d46f151c10640ae95c3c5d4329889f03f59cce7e4e3ed0d33120029c",
   "generated_at": "2026-08-31T22:58:52.202051+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/last-of-us-109-data-lt-1080p.webp": "7e4ce6a3be2d68699c0c489415b9ed733f48ed6b0957ace7deeb2619aa315976",
     "docs/itemized/figures/last-of-us-109-downloads-by-day-day.svg": "a2cdd23d459e63d742ac493460eab7f9557368c85933a311d5e87f54e03c4b6d",
     "docs/itemized/figures/last-of-us-109-downloads-by-week-last-of-us-109-week.svg": "9c5618f759cdd235e1a0127d9fb05cc2f6bd967117f04e2a316295fdeea92ec3",
-    "docs/itemized/last-of-us-109-sample-cache-audit.md": "626a64a44c9ca77358a2c48c30c8e27b02b23354e516c096ee44feb97d6b5315",
+    "docs/itemized/last-of-us-109-sample-cache-audit.md": "da7ede5f3b251dd0f6de3fadd1853f1f1dcf0f238d663dfbe224d7a8fc4abba5",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

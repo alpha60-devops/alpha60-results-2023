@@ -6,7 +6,7 @@
     "wikidata_id": "Q116050906",
     "wikipedia_url": "https://en.wikipedia.org/wiki/A_Murder_at_the_End_of_the_World"
   },
-  "coverage_sha256": "dcd093d82974ed90b6ed22b3f4bba3abe5e1a12b5f4d8a81629cb9e65105250b",
+  "coverage_sha256": "728e693c6442920eae36be47b38c16c2971659cb27d0d193aef1acac0ea4275e",
   "generated_at": "2026-08-31T21:44:40.093694+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/murder-at-the-end-of-the-world-101-data-lt-1080p.webp": "6d39fa4c9451ca6a0e949ea07c9ba3ebf8e39c099cc88157df8c443e603c101b",
     "docs/itemized/figures/murder-at-the-end-of-the-world-101-downloads-by-day-day.svg": "d5327f73fbc17d135affef8bca5e27b5d50b34cab16744dc0fcabdbb0e48c082",
     "docs/itemized/figures/murder-at-the-end-of-the-world-101-downloads-by-week-murder-at-the-end-of-the-world-101-week.svg": "6a7bd28585253da28f068a18cdc60ebf309e913e690fe51124365e88d955c231",
-    "docs/itemized/murder-at-the-end-of-the-world-101-sample-cache-audit.md": "ce12860e0dfa09a8546d01aa290fc70c2c270eb152210a9a8430bf2a44ed6c81",
+    "docs/itemized/murder-at-the-end-of-the-world-101-sample-cache-audit.md": "055c556b414fb608de748544e0ef06fd8fa6a1a86fa5ba16898d26a0b5cab5aa",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

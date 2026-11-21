@@ -6,7 +6,7 @@
     "wikidata_id": "Q114876189",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Magic_Mike%27s_Last_Dance"
   },
-  "coverage_sha256": "6d576dd624ea53ae58b44127060be3f060ea70577992b9c897211681ac530576",
+  "coverage_sha256": "b95bb93d786adab7c985f48be41e3b459ad870f6206af5016509c18891dabd4e",
   "generated_at": "2026-08-31T21:10:39.219265+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/magic-mikes-last-dance-data-lt-1080p.webp": "b0e1ce6c2fa3dbe0de9ca90d26b2dd8b19d9ccb6ad65b1c6aa532e51b0c4348b",
     "docs/itemized/figures/magic-mikes-last-dance-downloads-by-day-day.svg": "57dffb7f877de36444f319b1418d3bf75a8cedd2084bad2dad0b3277926e57d6",
     "docs/itemized/figures/magic-mikes-last-dance-downloads-by-week-magic-mikes-last-dance-week.svg": "11175a3aac3f8c2b6bba39c9422ac1db041c0af43e7117d93ba13d797ded9a1b",
-    "docs/itemized/magic-mikes-last-dance-sample-cache-audit.md": "8f7675ad6356a496db2efc635d5c8dedf089ca50781b865bcd72a2948c2c107e",
+    "docs/itemized/magic-mikes-last-dance-sample-cache-audit.md": "b307c4f35b6c26f87456c12eb2beb47b51546b3ed935bd11d4f5c02896f8015e",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

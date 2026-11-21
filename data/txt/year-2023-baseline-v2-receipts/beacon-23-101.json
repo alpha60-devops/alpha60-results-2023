@@ -6,7 +6,7 @@
     "wikidata_id": "Q113560816",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Beacon_23"
   },
-  "coverage_sha256": "d330f11273af3992bdb34e9757edb2ac69ffef755c5f4a87a92f84ed61d09967",
+  "coverage_sha256": "b85e583d00539e9e05490315143cc1c624e70f876059a689b3da1d1b025a5b64",
   "generated_at": "2026-08-31T18:47:24.052537+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "beacon-23-101",
   "published_files": {
     "data/csv/bytes/beacon-23-101-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "55c80caacbfbaeed5caf44ba02c596905da0f099a8e4cfc0e4c44ee5dd6acaa7",
-    "docs/itemized/beacon-23-101-sample-cache-audit.md": "3611a11753a1feb6039efeb7600a4cd45d874d752283150ff6d898d2c6f578d6",
+    "docs/itemized/beacon-23-101-sample-cache-audit.md": "69d990d2fafba5852ac8d22aefbe63ab16a92177779eae5842a0e22eecf00d3d",
     "docs/itemized/figures/beacon-23-101-carto-4k.webp": "9cd51b4be5c18e770d2be774e70b29121fcab11c5255b9406da322c6de169a2e",
     "docs/itemized/figures/beacon-23-101-carto.png": "a0baf2b44ea86c9a1819065836c329f9799c9d1e3e51867c115a11873e408f02",
     "docs/itemized/figures/beacon-23-101-cumulative-detail-btiha-itemized-by-bytes.svg": "7b5713b8b45730c61667998aac7ac3e74d576bf4950be4551b51d2aebb290a1f",

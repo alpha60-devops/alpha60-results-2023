@@ -6,7 +6,7 @@
     "wikidata_id": "Q46992827",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Warrior_(TV_series)"
   },
-  "coverage_sha256": "32587e729203151b5b8bb19b27bb542e0024602d0b7397501bbdb6a2940bb595",
+  "coverage_sha256": "0de6b27fc1887106cc1c8b069f73cd8c1f0306f6b2eebf57f6121bab9c9b23fe",
   "generated_at": "2026-08-31T22:03:19.055103+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/warrior-310-data-lt-1080p.webp": "6b985d1d1d391360ba2d57351427b28b649611b6971c133ccac5ddba51c33215",
     "docs/itemized/figures/warrior-310-downloads-by-day-day.svg": "da95b1cb0a86fedb5d065a93e42411706dd92fadeabe2cb3f88689b4d3f9923e",
     "docs/itemized/figures/warrior-310-downloads-by-week-warrior-310-week.svg": "39f006a4797796242f30c8ebf15fe159499210d1890c424d26bc5e669fa6f197",
-    "docs/itemized/warrior-310-sample-cache-audit.md": "9763f9d5d02e766d7a79ffea9c5138444f0eebabb19aca597bdef581e98df354",
+    "docs/itemized/warrior-310-sample-cache-audit.md": "6fc95aa59829615f497bf896a463194faab09af97655c9257a2d7fb955d10994",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

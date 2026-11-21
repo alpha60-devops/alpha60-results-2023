@@ -6,7 +6,7 @@
     "wikidata_id": "Q108839994",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)"
   },
-  "coverage_sha256": "aaff6658ca55b9ff0b33f3dd89a21c1d89b21703db9934767227da1747038e4b",
+  "coverage_sha256": "38b2a6e5f3e78470104793d7eac1307f4d52f171b9e6c5fcb4093cc0efb6aa3b",
   "generated_at": "2026-08-31T22:53:28.242400+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/oppenheimer-data-lt-1080p.webp": "d24556385cb79588b20451a66cf32082545c176b6371ebf0bcfbe1391c3713b1",
     "docs/itemized/figures/oppenheimer-downloads-by-day-day.svg": "fe2c06155d6984cd0280b380ee286310497f82381ab250b276aa320dc1969431",
     "docs/itemized/figures/oppenheimer-downloads-by-week-oppenheimer-week.svg": "9128e98f7e06d90f02c8c64b94193df87fc4ca06570c9946524a873ecc9c22cb",
-    "docs/itemized/oppenheimer-sample-cache-audit.md": "803b8e0a3244ec44066eb70e27539264b6342ec7e2b64ca2f46ff17177e6541b",
+    "docs/itemized/oppenheimer-sample-cache-audit.md": "de4e1c0fcdb1561df5be499cdbbce264be36ab9800fdc0cf186f377fc6d97db3",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

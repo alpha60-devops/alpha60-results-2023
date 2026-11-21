@@ -6,7 +6,7 @@
     "wikidata_id": "Q111582387",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Prehistoric_Planet"
   },
-  "coverage_sha256": "10a618af34b329e7fa1e1d9c169a49761eda74a98c0e755b508764008ab85693",
+  "coverage_sha256": "3905464d18698e448db1a49e402abdf5430ec9bb8594ddd8d77d7bd4b8fd7a11",
   "generated_at": "2026-08-31T23:02:26.601144+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/prehistoric-planet-02-data-lt-1080p.webp": "7c91cc3579d00d52c82cb362e94a73f39bf71953be48f9261f16762da9e5cb63",
     "docs/itemized/figures/prehistoric-planet-02-downloads-by-day-day.svg": "653418454a17eaf8d87b20b1e8942d4f976dc0627bc982a6c697e277ace2b7dd",
     "docs/itemized/figures/prehistoric-planet-02-downloads-by-week-prehistoric-planet-02-week.svg": "aa85b47d69945759db1cd5c34275b6601241daec7c9b2100e376d141641f6924",
-    "docs/itemized/prehistoric-planet-02-sample-cache-audit.md": "065972086a08a58f3fd71b8fec41b54a8141a0fbb0d3e093fbf2e9dab9f0dca4",
+    "docs/itemized/prehistoric-planet-02-sample-cache-audit.md": "bb291e650c411d50ca8eacc6f8e08ec2d78c4f23f27b12f170d7685a8e35b3c7",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

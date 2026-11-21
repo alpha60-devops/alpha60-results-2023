@@ -6,7 +6,7 @@
     "wikidata_id": "Q109901438",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Reacher_(TV_series)"
   },
-  "coverage_sha256": "e2094dfd776d96e68d1a153c78c26b7d3bfe0a1d97bc0ffd548bc61df9e48eca",
+  "coverage_sha256": "d45a91b984891ead90b9cc6f17b7930002724a4aaefb35ddd13d9abecc9fe624",
   "generated_at": "2026-08-31T21:54:17.180294+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/reacher-201-data-lt-1080p.webp": "c88db71bf7c4ca08d7c051d3a8ec326ea4a0f5a1a0be21b0170d4eb6be36220b",
     "docs/itemized/figures/reacher-201-downloads-by-day-day.svg": "277e6e77be7ca1177f88cac526218963365cfff926e5b47a4de1d96f88e233c0",
     "docs/itemized/figures/reacher-201-downloads-by-week-reacher-201-week.svg": "4644184c3e978a65b0ea8280fb7e93fa8a3342cdb573c68d23e2b7b30d3207e0",
-    "docs/itemized/reacher-201-sample-cache-audit.md": "eb48d0e58a44225bbea3467fef9ac930f0119ad5268d2b827b68a30a09c06b51",
+    "docs/itemized/reacher-201-sample-cache-audit.md": "e0d6fc049670ac68c172dc56192d884325b7899ad1b8dc7c8345228faefbbc9c",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

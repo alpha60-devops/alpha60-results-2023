@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-31T06:28:24Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/witcher-03.1.xz`
 - Hour directories: 4356
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 4 (44 missing hours)
 - Missing days: 1

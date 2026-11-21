@@ -6,7 +6,7 @@
     "wikidata_id": "Q64349029",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Loki_(TV_series)"
   },
-  "coverage_sha256": "d70f1b6e14c2fe7094d0ae957edf8640483cb00a445d6428f077990297ac323f",
+  "coverage_sha256": "9d1926710d693acf8c0ced96cdf4049ffcad8c55997e2d3c623edd05e46ca38d",
   "generated_at": "2026-08-31T20:57:52.028584+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/loki-206-data-lt-1080p.webp": "216cbc249d9d1bec023ba5aafbc81b43b1b01112c8cd665312079756985a4860",
     "docs/itemized/figures/loki-206-downloads-by-day-day.svg": "8fc4a6a14dc1dbfc15c3946c996d620058155f85858000337b2ad9cc9a9972d7",
     "docs/itemized/figures/loki-206-downloads-by-week-loki-206-week.svg": "fe2aadb4892e4d5d1b85a761a176160d7df63664ede33bd97437cc025a76e9d1",
-    "docs/itemized/loki-206-sample-cache-audit.md": "ecc897bfc58ffd7281f128b19c816fc97351dabda19e89ae3802a2c6dc9393c6",
+    "docs/itemized/loki-206-sample-cache-audit.md": "217b1be4876fc4300e912aa01ab004a58949811d9a5892c6617ea988156ceb82",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q108671102",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Super_Mario_Bros._Movie"
   },
-  "coverage_sha256": "7968639baf56ae7e780b6173ca767f57209be6c1b629ba7780a7fa46355a67b4",
+  "coverage_sha256": "1eb046c1287ae9c2b56cabbfc9f2363c35b144bc16ce5206dadea7ea0f981f27",
   "generated_at": "2026-08-31T23:56:05.043155+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/super-mario-brothers-movie-data-lt-1080p.webp": "3f47c63503ce95575455dc1a3c1ce75e3a7b5131cf8758cdb497a69ae14e99cc",
     "docs/itemized/figures/super-mario-brothers-movie-downloads-by-day-day.svg": "c5d818e46bd656d1be517f331a4e3813e7a2cbebe7bb2999b3156774bf6f0adb",
     "docs/itemized/figures/super-mario-brothers-movie-downloads-by-week-super-mario-brothers-movie-week.svg": "0116fc37aae3840fa1201b9e0b3b940bc0de5f0e75f9f38f55667653834cba7e",
-    "docs/itemized/super-mario-brothers-movie-sample-cache-audit.md": "b7e02dad8abb01d4da6902436072cdb83384ad79594023d448a6dfa72aa17dc7",
+    "docs/itemized/super-mario-brothers-movie-sample-cache-audit.md": "13613589a0524a73da72629314603c1f0b84e570f9425cf9af620d2e4284a99b",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q48817408",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Queer_Eye_(2018_TV_series)"
   },
-  "coverage_sha256": "212e5298a3e22d1f37ecd27dab624502a81fa01983d64f905d2357dea126c982",
+  "coverage_sha256": "4985324f3be73003b0d17fbd9b910869703c5f1b850c1b38ea85f745fccc78d9",
   "generated_at": "2026-08-31T21:28:50.103390+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/queer-eye-2018-07-data-lt-1080p.webp": "a1fc94bbfaa764cc2db9ad62a17eaa1e0e50f3ced346edaaa215924a904384ba",
     "docs/itemized/figures/queer-eye-2018-07-downloads-by-day-day.svg": "b5d75fe81e66276590af5e6f7f01294dd5e8f6d80b60d9a520870308dba1bdee",
     "docs/itemized/figures/queer-eye-2018-07-downloads-by-week-queer-eye-2018-07-week.svg": "24bfac3b85b4a0325ef1547fd580579297d594868f534c289bdace847f81db50",
-    "docs/itemized/queer-eye-2018-07-sample-cache-audit.md": "ae6c2b0d626d5ac5d8c2b9431735b712b55d9e1a75ff9f86e8208d11f109b065",
+    "docs/itemized/queer-eye-2018-07-sample-cache-audit.md": "f681518e05f35b24aa9254065c1eb361862bb89b86ec32b696e0d6c7cc322ad6",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

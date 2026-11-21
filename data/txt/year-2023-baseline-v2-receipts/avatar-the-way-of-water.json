@@ -6,7 +6,7 @@
     "wikidata_id": "Q3604746",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Avatar:_The_Way_of_Water"
   },
-  "coverage_sha256": "fc9563e5113b665ac036a981ecfb3eb5a4c84a82604874785f67c12e2661d333",
+  "coverage_sha256": "d8f059a404c68547f4793145463a1c7b01d09bc47ebd94604e18b95a830211a4",
   "generated_at": "2026-08-31T18:38:43.126447+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "avatar-the-way-of-water",
   "published_files": {
     "data/csv/bytes/avatar-the-way-of-water-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "88acaf036a0d1ba0a13315f41a08fdd1c965ce57057db5f27c7a4ecc4e86a678",
-    "docs/itemized/avatar-the-way-of-water-sample-cache-audit.md": "b901bc89312da85d8673fe6973d6f9bc6220f916d5e699e1cf5d43d04bd5f01b",
+    "docs/itemized/avatar-the-way-of-water-sample-cache-audit.md": "b7a4a1fdb0fce7a63424ec931b445013f3aad6bfa8526da1bb225927b0797a1f",
     "docs/itemized/figures/avatar-the-way-of-water-carto-4k.webp": "d4983aa682579698f1472219376f6ed4b6ca1591815df8933892a6b616c49511",
     "docs/itemized/figures/avatar-the-way-of-water-carto.png": "9e7a59286d5432443bcd6dc23f108110cc839dbae1916809f25830192093288b",
     "docs/itemized/figures/avatar-the-way-of-water-cumulative-detail-btiha-itemized-by-bytes.svg": "9e0953539599a253fb2b6876e438eb30e2b97e9f676f8289f1ae761120368bce",

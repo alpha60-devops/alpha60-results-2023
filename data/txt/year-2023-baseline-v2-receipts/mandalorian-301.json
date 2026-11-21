@@ -6,7 +6,7 @@
     "wikidata_id": "Q56876444",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mandalorian"
   },
-  "coverage_sha256": "3f0f3205fae34e99f3e1e591c1329583944898b43061141490d359d2dca99ef7",
+  "coverage_sha256": "76c02d6ff564fe6ba16f5233254871c669d73328a80a1a40ddc819f2d20db511",
   "generated_at": "2026-08-31T21:02:12.238212+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/mandalorian-301-data-lt-1080p.webp": "e085e354170e90de4b445195107488c7857badcbd8702c843558430ed0678824",
     "docs/itemized/figures/mandalorian-301-downloads-by-day-day.svg": "f98574401615c2dd94ade4fe18e089676bf7fc7aa63c1067852fca504e47017f",
     "docs/itemized/figures/mandalorian-301-downloads-by-week-mandalorian-301-week.svg": "c053c3a05659163b67523974c2ebb5530efb2da702825cf30e850d2089a9eded",
-    "docs/itemized/mandalorian-301-sample-cache-audit.md": "455352f1158197d17652b311638156ecedd2e158a065bee410f4b8d85b98b4d9",
+    "docs/itemized/mandalorian-301-sample-cache-audit.md": "87c97dd5eade8d303bc4f62b7f7b4084cb74ccc491b7521a4bda8a4faef30a64",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

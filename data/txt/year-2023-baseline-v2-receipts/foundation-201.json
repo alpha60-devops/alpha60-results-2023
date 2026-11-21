@@ -6,7 +6,7 @@
     "wikidata_id": "Q56281007",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Foundation_(TV_series)"
   },
-  "coverage_sha256": "0ff946f4d7bb56956e9387bb52eef25e132f93e053f08398ab71b15844455118",
+  "coverage_sha256": "54f7f3691b8584e1b72bde92a4cf4307a3982b7b777af06600d3b63933f7baa5",
   "generated_at": "2026-08-31T19:14:11.468077+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/foundation-201-data-lt-1080p.webp": "76cca456b9e3fc3898ab7c896c95269532b979e4d064929bf97a5920109d6bb5",
     "docs/itemized/figures/foundation-201-downloads-by-day-day.svg": "0e4627910e5377d26cef615c7928a68f07a125e595640a9cf2509966eb466a64",
     "docs/itemized/figures/foundation-201-downloads-by-week-foundation-201-week.svg": "de9a7a9b9908450ad417119ae36c4d0defb74299dfbe6365e2210c1a074abde5",
-    "docs/itemized/foundation-201-sample-cache-audit.md": "1af8457723c795884f04cddea11505989f817ed0e8ce51fe71f457805bcc9e3b",
+    "docs/itemized/foundation-201-sample-cache-audit.md": "49e212910864834e2df0c7674744ba4c085a2b7283401e219e126a1f42bdd391",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

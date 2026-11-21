@@ -6,7 +6,7 @@
     "wikidata_id": "Q104153367",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_Ahsoka"
   },
-  "coverage_sha256": "cdcb14806ed7d12c78de5df57ee0825f89706c6629bd4dbf03096ac3fa1e2a73",
+  "coverage_sha256": "b5d21c5b73d71038eedc830d2874ec7ba60c779216ed6864641a62213031be92",
   "generated_at": "2026-08-31T18:08:51.794131+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "ahsoka-108",
   "published_files": {
     "data/csv/bytes/ahsoka-108-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "259b7b4a3be24bfdbcebb3d2cb190c573ba73f25908f2778f79e09c096ba6eff",
-    "docs/itemized/ahsoka-108-sample-cache-audit.md": "621d1ce5d0ae07edc5c46a5ec9f348f7bcf7e14a98fca8a20ee5bc1dee8d5d49",
+    "docs/itemized/ahsoka-108-sample-cache-audit.md": "19758bc2dce0e0f19835c720e82c5efee509197c18bf8e9ba183747753db42af",
     "docs/itemized/figures/ahsoka-108-carto-4k.webp": "c2ded51adf14d0254f31e3ff3aa1f04e3f77d68103f355bc23087614e8e90dc8",
     "docs/itemized/figures/ahsoka-108-carto.png": "cdcc13b5712f7762a0c2ce5fced19e567efcc69f1b31fff6f7834d6e7630be91",
     "docs/itemized/figures/ahsoka-108-cumulative-detail-btiha-itemized-by-bytes.svg": "921186622f824d0ad537db3c89eaba0f6a6aba48f926f80cf9f56fae606171c0",

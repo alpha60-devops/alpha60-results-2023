@@ -6,7 +6,7 @@
     "wikidata_id": "Q54860489",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Panther:_Wakanda_Forever"
   },
-  "coverage_sha256": "c6ddced6176d2f8f88324167f6d33cd3446a77ecb22237d3d48a7414648ad2c3",
+  "coverage_sha256": "a580c5d7acba396780478620310470d7472e07668867955cffaf18477ff715e2",
   "generated_at": "2026-08-31T18:47:20.958288+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "black-panther-wakanda-forever",
   "published_files": {
     "data/csv/bytes/black-panther-wakanda-forever-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "244d2814e31adbefef97ff73a997e08928bfc413c2a2576d87cab7a30a71df9a",
-    "docs/itemized/black-panther-wakanda-forever-sample-cache-audit.md": "c34489c1a756aa06a934edea616ca6d58cd8773d509d8ab320e068a2dc218a3f",
+    "docs/itemized/black-panther-wakanda-forever-sample-cache-audit.md": "462421df080ffe38232f49d54b3e7b6c9ec4e3cbebbe9f736e91cdd3ab5d70e0",
     "docs/itemized/figures/black-panther-wakanda-forever-carto-4k.webp": "11982c4de3e7a60c5eff3d8bbac7c86dc92487b0f6d33ddb734931e4b5488d6c",
     "docs/itemized/figures/black-panther-wakanda-forever-carto.png": "b1110a44bcc6ab9d73ea5d5f303027544ec20ec65b60b97d5a235e2e5bb0dae6",
     "docs/itemized/figures/black-panther-wakanda-forever-cumulative-detail-btiha-itemized-by-bytes.svg": "40f8d3f0cb33aff324da28063f3cb47690777005a4bb54e4e7e6b065abb35343",

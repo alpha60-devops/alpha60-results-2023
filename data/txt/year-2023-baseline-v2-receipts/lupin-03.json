@@ -6,7 +6,7 @@
     "wikidata_id": "Q104082429",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)"
   },
-  "coverage_sha256": "9bd04dcd914c93ee4157f7ccee4a2a3115f906f705bcc7305b6116c976bded6a",
+  "coverage_sha256": "2fb0916b44cb766ce44f5751e7acf2bba575620157ae2af7162270a35fae6cea",
   "generated_at": "2026-08-31T21:08:16.952823+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/lupin-03-data-lt-1080p.webp": "51bc1f607f6884e720febedeceb2b10b18d43d5fe8c9fbac19c5c84d811b2eaa",
     "docs/itemized/figures/lupin-03-downloads-by-day-day.svg": "bebdac551c946b81417cbe4d5f9d6b02b9f0664b5ec1d03312e5b71124f520e9",
     "docs/itemized/figures/lupin-03-downloads-by-week-lupin-03-week.svg": "7d4ff860a4eea6b5393e90c977b8127241a8e508d7ebaa5a2a4e6017c0ad8292",
-    "docs/itemized/lupin-03-sample-cache-audit.md": "0d592b5557b09333c335cc19330583394b26a3400f76c7e1af96fb8522058e9c",
+    "docs/itemized/lupin-03-sample-cache-audit.md": "b6ed585fcac11d0a16a2501b9f7bfac60b4b10773daa49ee36f0fe192de65983",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

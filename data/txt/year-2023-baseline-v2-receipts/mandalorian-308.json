@@ -6,7 +6,7 @@
     "wikidata_id": "Q56876444",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mandalorian"
   },
-  "coverage_sha256": "e6014f717344b5b1367a09b4b5c9aa28ca17231157f23b8b6c26814cc2acf631",
+  "coverage_sha256": "19bee5529c1a398436ee5cb8daef5c7444bd2066037b29dec6b2762a059fe394",
   "generated_at": "2026-08-31T21:10:39.177308+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/mandalorian-308-data-lt-1080p.webp": "b928040bc6bbf0a614ce287c7fbcee79e425365fa34b674817bb0a217a813c90",
     "docs/itemized/figures/mandalorian-308-downloads-by-day-day.svg": "b2c762b74ded3c883a55eeb708face53caa1c29b85d3fddb5f0356df43f2db73",
     "docs/itemized/figures/mandalorian-308-downloads-by-week-mandalorian-308-week.svg": "9564b876aaef7c55753f5f00e5ef2cb8e50738fd4ffb86bdec9beb4f442b52d9",
-    "docs/itemized/mandalorian-308-sample-cache-audit.md": "6d62cd207816c1b7e03687c4844e1b57fbebe4de0421e10dd3718efdd639f1f3",
+    "docs/itemized/mandalorian-308-sample-cache-audit.md": "125da06ed01479580dff21708d57719de7d7d7a20604bfcc38461a8505b02d7c",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q87131973",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)"
   },
-  "coverage_sha256": "873492b5b23d412c1eb5d6c762fbc1d28440d88be140dd0063dd9a21d5e20269",
+  "coverage_sha256": "23845c1070ebfd82001c964a0fdb5a7510b6ecbffdd9887599c1733e1c6a8a31",
   "generated_at": "2026-08-31T22:44:38.226411+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/last-of-us-101-data-lt-1080p.webp": "d24e8962a838312d85be83801c4750df41df59b3184ce3616f468103bd9b17cb",
     "docs/itemized/figures/last-of-us-101-downloads-by-day-day.svg": "42278878ada88f790cac2c9169fc7ddf1ef47cbf871b239aa1ce62ba6af2cb93",
     "docs/itemized/figures/last-of-us-101-downloads-by-week-last-of-us-101-week.svg": "a423e53da68c1e9a8153402e017c77a2bd46dd8911e345640b597b3c31e47dac",
-    "docs/itemized/last-of-us-101-sample-cache-audit.md": "ece4efe1148aaca4fd3a2c11ada55c36a3baa97846f322921c31e41910971ee1",
+    "docs/itemized/last-of-us-101-sample-cache-audit.md": "9d1ef93ce4c7f00e874696959c37b00cfd2ec12b11ff9b6e3dd256373b1a93b0",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

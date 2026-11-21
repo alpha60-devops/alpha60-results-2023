@@ -6,7 +6,7 @@
     "wikidata_id": "Q107643398",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Liaison_(TV_series)"
   },
-  "coverage_sha256": "b82a3063f2afc06c265d4883211c2203572dbc27a9a0c18ce33f2c91cd0c99ee",
+  "coverage_sha256": "635fe2109f96c8e19f22b46c5bc80e4593c0bf8f2c0788510b428b47114cfb06",
   "generated_at": "2026-08-31T20:11:50.113688+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/liaison-101-data-lt-1080p.webp": "b4413d947dd6cdb8913836e5bcbd6e122a1aa04a40771e9e818e09b50dfcb435",
     "docs/itemized/figures/liaison-101-downloads-by-day-day.svg": "aa87ecfdd300810835d4e041eb9d354b11682fdd1035607c0442484250620f32",
     "docs/itemized/figures/liaison-101-downloads-by-week-liaison-101-week.svg": "fecc41fb2804307309ebcdeaf6ecb437167345d5aff6898a6d68c25be6209be2",
-    "docs/itemized/liaison-101-sample-cache-audit.md": "d71e2851f47b41681ef9c6a034a6fd35d3ae8cc6356026c5cd98245b45701454",
+    "docs/itemized/liaison-101-sample-cache-audit.md": "65a712674320bccc8d0d22f55d210b1d59aef8f55a9d895cd537c86a2a16b1da",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

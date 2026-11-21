@@ -6,7 +6,7 @@
     "wikidata_id": "Q113114887",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Monarch:_Legacy_of_Monsters"
   },
-  "coverage_sha256": "b6df44d6bd553c4c4ade6473f3baa882e993a104e222b178f8f0c8260063ef6b",
+  "coverage_sha256": "1f4e074c492c1753c9d440a2d7611b768763e67ac603aecd5a5516a26bb1dabc",
   "generated_at": "2026-08-31T21:37:33.974936+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/monarch-legacy-of-monsters-101-data-lt-1080p.webp": "f7573139371426aba292e87aa4ba4f3a15368e1a4371b9fdf535a78d413d9672",
     "docs/itemized/figures/monarch-legacy-of-monsters-101-downloads-by-day-day.svg": "da09b72faa4e573ac24588eb619109b5c4dd9cde559b42883b32a0171a724cf4",
     "docs/itemized/figures/monarch-legacy-of-monsters-101-downloads-by-week-monarch-legacy-of-monsters-101-week.svg": "d00a75ba2eebcef4b5bffc9e4370655e65174fd79a15ec5a91f84fb4bd218763",
-    "docs/itemized/monarch-legacy-of-monsters-101-sample-cache-audit.md": "b07e5bf1368049b1263b15cf48db18bbd03c58bd232ae32f79388529157cedab",
+    "docs/itemized/monarch-legacy-of-monsters-101-sample-cache-audit.md": "0fd7351aafaba08d2644f75cbcdcba32bc2f1f68eeacc5d8d33989910ffb5e87",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

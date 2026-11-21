@@ -6,7 +6,7 @@
     "wikidata_id": "Q104902025",
     "wikipedia_url": "https://en.wikipedia.org/wiki/They_Cloned_Tyrone"
   },
-  "coverage_sha256": "90783ac753e19ce9443753f4d25b05cdd166ace7cfbdd201b77ff67c3f6bcecf",
+  "coverage_sha256": "d8770b5eeac89c9d2117e23cc2bfb036a73ebb935268587d478d0508d4c7b4c0",
   "generated_at": "2026-08-31T22:01:08.378774+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/they-cloned-tyrone-data-lt-1080p.webp": "23df6bfe2e13a74ee6134095a7233bcaae8cb801fd1411ca7798ecfb27dc0c44",
     "docs/itemized/figures/they-cloned-tyrone-downloads-by-day-day.svg": "3b5241474d7d0b15df5ba9069ab9fe49de2219ea23c50b5989bd825becd78527",
     "docs/itemized/figures/they-cloned-tyrone-downloads-by-week-they-cloned-tyrone-week.svg": "d0a77f7aa68666246fca2b33daf03ef40430267823f52020580a6b1fc9d4f5a6",
-    "docs/itemized/they-cloned-tyrone-sample-cache-audit.md": "108a32e11acf5e23930250203f7837ec85282f88edddce2ff76feb338011b15d",
+    "docs/itemized/they-cloned-tyrone-sample-cache-audit.md": "9ab8ad8dfa85725c4960800daa4ddfbfb2861728347782d7e1b2eec03f4b9658",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

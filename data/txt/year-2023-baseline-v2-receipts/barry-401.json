@@ -6,7 +6,7 @@
     "wikidata_id": "Q26812664",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Barry_(TV_series)"
   },
-  "coverage_sha256": "7ed46d7ab3e6a477d64be0d86e66c8604719fedce7dbfab2a48bd058e26785d2",
+  "coverage_sha256": "2526b5ace4b1790eedb1098d87af74b04b1acc04083a780eeab0c29a090b47c3",
   "generated_at": "2026-08-31T18:40:51.974478+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "barry-401",
   "published_files": {
     "data/csv/bytes/barry-401-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "1601c332a1dfb744cda5ec64a791f07bce8f9878b97377bebe78e37267f4d49a",
-    "docs/itemized/barry-401-sample-cache-audit.md": "ffb74b251bd8cdd0b725bee26c96b5e6379f78bf56af6a2983b1846a192057c3",
+    "docs/itemized/barry-401-sample-cache-audit.md": "6dccc219bd2c44bd55b76298660f5eb8f43567cf338d05d190c232e21d1921be",
     "docs/itemized/figures/barry-401-carto-4k.webp": "b9cb95bbf73aac421f1b46845753046b7e5bce881b4d87a5073878b710509369",
     "docs/itemized/figures/barry-401-carto.png": "ede7fd9a488f51d47603d86bc950f8051efcbce93ef9cbc58b39bca60d4c7d3d",
     "docs/itemized/figures/barry-401-cumulative-detail-btiha-itemized-by-bytes.svg": "cd613be5a3028cf4533e62b8cb5e16cea372a3653086f960066000b18fc5f5ca",

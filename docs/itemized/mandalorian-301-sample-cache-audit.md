@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-31T06:28:23Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/mandalorian-301.xz`
 - Hour directories: 4350
-- Zero-length sample files: 1
 - Other unparsable sample files: 0
 - Hourly discontinuities: 1 (1 missing hours)
 - Missing days: 0
@@ -39,9 +38,12 @@ before writing the file, or a sampling host whose disk filled
 before the write completed. Caching proceeded past every file
 listed here.
 
-### Zero-length sample files
-
-- `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/mandalorian-301.xz/2023-04-18-at-13-00.tar.xz`
+<details style="margin-bottom: 1rem;">
+<summary>Zero-length sample files (1)</summary>
+<ul>
+<li><code>/run/media/bkoz/gold/src/alpha60-samples-raw.gold/mandalorian-301.xz/2023-04-18-at-13-00.tar.xz</code></li>
+</ul>
+</details>
 
 ### Sample archive discontinuities
 

@@ -6,7 +6,7 @@
     "wikidata_id": "Q116986914",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Full_Circle_(miniseries)"
   },
-  "coverage_sha256": "72ee19d5a8cd1d1abee4dda0a77d54ac5f81c88b697d472ae1ff863523817548",
+  "coverage_sha256": "a73aaaeb2653f6bdb336ce3ed4e2058e655669be94ecfe300641dccd4ff5f8b9",
   "generated_at": "2026-08-31T19:18:23.904508+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/full-circle-01-data-lt-1080p.webp": "31b4d7d36355faf3f3f03503492c517564ac70d7d71421fb637c794511bebd0c",
     "docs/itemized/figures/full-circle-01-downloads-by-day-day.svg": "b4e195498a6004112b42bc89a4080dd3d83c32099efdac0e3787d6e4e16492c1",
     "docs/itemized/figures/full-circle-01-downloads-by-week-full-circle-01-week.svg": "ccb192135cb8ef7881f6e6d7bfbfbcee2fd6106d1fbb044087c1e2a94129821d",
-    "docs/itemized/full-circle-01-sample-cache-audit.md": "ca92b09f140c68283979830187c93744d8003b532ea7f549c91e16b9afcbabf3",
+    "docs/itemized/full-circle-01-sample-cache-audit.md": "3d608a7c0029f7a31cf97799756429cb49b1216d00aa7e9975412efef26937e5",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

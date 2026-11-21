@@ -6,7 +6,7 @@
     "wikidata_id": "Q47500433",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Witcher_(TV_series)"
   },
-  "coverage_sha256": "e964c80957a52b3fcaac95819bcc9b336a8fe9a8a4553b49e922d034540e808d",
+  "coverage_sha256": "3f3d227eac0c4fa00cf52de3d719ddfc143a4aab75da73f371f7627c4a52ac0e",
   "generated_at": "2026-08-31T22:27:12.701738+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/witcher-03.1-data-ge-1080p.webp": "c137b293d4f6d33bcc856657de8e3a6115dad7c5638146ed46d8abba612a132a",
     "docs/itemized/figures/witcher-03.1-data-lt-1080p-4k.webp": "bf5928dbed8eabfcc4961eb51b74494f66ef494139e70899c04bbf98bbebd6b6",
     "docs/itemized/figures/witcher-03.1-data-lt-1080p.webp": "384b1174c7580cb3489af8a5fc66b6a9b9d4c17b2f118758672e5c6f7196e8b1",
-    "docs/itemized/witcher-03.1-sample-cache-audit.md": "952c3bb555bf5856c2890cd1b0aab91710830ef09d62b6a636021585bc1ea72c",
+    "docs/itemized/witcher-03.1-sample-cache-audit.md": "4de82c45a2957a87d9f99c66a240ee4525e53bc2c611d98d5fab57b0f455433f",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

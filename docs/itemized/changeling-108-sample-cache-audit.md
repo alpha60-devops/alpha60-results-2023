@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-31T06:28:23Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/changeling-108.xz`
 - Hour directories: 1663
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 0 (0 missing hours)
 - Missing days: 0

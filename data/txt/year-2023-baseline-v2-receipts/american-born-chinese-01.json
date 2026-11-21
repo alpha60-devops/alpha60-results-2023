@@ -6,7 +6,7 @@
     "wikidata_id": "Q111169509",
     "wikipedia_url": "https://en.wikipedia.org/wiki/American_Born_Chinese_(TV_series)"
   },
-  "coverage_sha256": "d7db041c73e71fc891da04fa68f45834f036e2dfbbb163e39b66e2dbc05320cb",
+  "coverage_sha256": "f383cc39cdcc674431b2e74fe88aadfccc090e9c7307faffac52d8051c063a68",
   "generated_at": "2026-08-31T17:50:06.543750+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "american-born-chinese-01",
   "published_files": {
     "data/csv/bytes/american-born-chinese-01-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "61e3f72a38139131dcb0dd3456ca956e8ba25e9f91724a274358f8375e327f38",
-    "docs/itemized/american-born-chinese-01-sample-cache-audit.md": "f141d071dade9df278f1da772f7260c44cfc1b8560cec556064a7f9807352743",
+    "docs/itemized/american-born-chinese-01-sample-cache-audit.md": "27993bbebda090d4e6da3ab765bb2781ea19e6203c7b3d991b35f5391411cc33",
     "docs/itemized/figures/american-born-chinese-01-carto-4k.webp": "6ece369b9e270da9fd8807aab83967c4f5b611e42b1d9a8fb3faf61d4f77821a",
     "docs/itemized/figures/american-born-chinese-01-carto.png": "5b48d18e8fe2cc6f77be0c7716f9c2e049914b7b7214b364e1fc2786c1e6aff3",
     "docs/itemized/figures/american-born-chinese-01-cumulative-detail-btiha-itemized-by-bytes.svg": "019d1573e146ecd8da878523e1cadcdf818b0fefb66104f5e40d877afe82b41e",

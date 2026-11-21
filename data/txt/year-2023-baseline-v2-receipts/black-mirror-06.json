@@ -6,7 +6,7 @@
     "wikidata_id": "Q558112",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Mirror"
   },
-  "coverage_sha256": "3d9c1ecc482546c728f5d4c85b75d5b31416b75a22e5b6b64df8b4783ffbe832",
+  "coverage_sha256": "5bf30cf7f83f86fbad97a3da1a65366cb0c060633bb6d2790cd5733045f77aab",
   "generated_at": "2026-08-31T18:56:20.721033+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "black-mirror-06",
   "published_files": {
     "data/csv/bytes/black-mirror-06-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "99b3da7a0bf65055623f34d970b46578f32beee63514b314406714246b0b7e26",
-    "docs/itemized/black-mirror-06-sample-cache-audit.md": "f913e16012f3879ff51bfb53a470d2c4b9dbc1bfa0b3c58215379fde6864039b",
+    "docs/itemized/black-mirror-06-sample-cache-audit.md": "01e9554f0025604ab09d72595f5080bf4b2367c520e8934a16598d7913738f86",
     "docs/itemized/figures/black-mirror-06-carto-4k.webp": "d80aad22cd25472362709b27f97174cf238ec292ad0a4ecfd999a43dd63dde50",
     "docs/itemized/figures/black-mirror-06-carto.png": "37c0959b27391f50bb8d2c65efa10d96769230df9304d55246fd6057d6a793b9",
     "docs/itemized/figures/black-mirror-06-cumulative-detail-btiha-itemized-by-bytes.svg": "b2304793725013a7076ca7176525e5e38340a83242ed61f0925ecaa00b8aaec1",

@@ -6,7 +6,7 @@
     "wikidata_id": "Q15931555",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Fargo_(TV_series)"
   },
-  "coverage_sha256": "1fc9651c2af3b89d49d8caa1535b90a90285aceb3259be4b2bc53dc39af26486",
+  "coverage_sha256": "a8588f0a41baacb0f373f4adcbfc39510c25817c60d0ffcd6e4794f243e88ea0",
   "generated_at": "2026-08-31T19:09:28.616172+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "fargo-501",
   "published_files": {
     "data/csv/bytes/fargo-501-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "44c8565540d447c5790a5d25e2a5591d47f0e205bbb39c7fcb21e7efb82a2f9b",
-    "docs/itemized/fargo-501-sample-cache-audit.md": "c12ae27213499ccd31c4e3d211c0df58c2cea4fd0b08590a084f891b959adca9",
+    "docs/itemized/fargo-501-sample-cache-audit.md": "16043bc859c7cd51b78405d9b7f110c672cc1dbab5cecaac476d25fceb741d78",
     "docs/itemized/figures/fargo-501-carto-4k.webp": "21e7b1272b2cb3aba4e08c4b7f66dabdd4a765aba61205794f9ee98dc8db0f1d",
     "docs/itemized/figures/fargo-501-carto.png": "93a4117a671b345d90b77660ad85eb41c355327bed3a4960518b040088ba2a2d",
     "docs/itemized/figures/fargo-501-cumulative-detail-btiha-itemized-by-bytes.svg": "333e1e14e1b99bc8e6d33dc95ff51c33fc89285325e55be6e13d144b932fa8ab",

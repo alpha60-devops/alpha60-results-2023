@@ -6,7 +6,7 @@
     "wikidata_id": "Q76448600",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse"
   },
-  "coverage_sha256": "839dc48ac01811e70a92302459299975f32612f938ea70770c403131f954871c",
+  "coverage_sha256": "0a272e80c6326cfc3d5249d7a3fa2eb5a1c2a29ab318be860f8ca72da5d091cf",
   "generated_at": "2026-08-31T23:36:39.313021+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/spider-man-across-the-spider-verse-data-lt-1080p.webp": "9152e68ebe46c343889df350af93d02c834e966c1d9f08d2ddbb0cb3e1b5c6c3",
     "docs/itemized/figures/spider-man-across-the-spider-verse-downloads-by-day-day.svg": "5604d66fdcf9db6a09c4576b0290e0153b01a4409ae984397dbf4e0826e1ea75",
     "docs/itemized/figures/spider-man-across-the-spider-verse-downloads-by-week-spider-man-across-the-spider-verse-week.svg": "6ae0ad56e373e9f15ff427ca0360dd8f2a3a2eff478aeec79ca709389789fe71",
-    "docs/itemized/spider-man-across-the-spider-verse-sample-cache-audit.md": "9b7200c7b14fbb82f70007b85658b0626e845f0d2b7aee9d960c431f81a41acf",
+    "docs/itemized/spider-man-across-the-spider-verse-sample-cache-audit.md": "96aca3891b39dc2129e7fd9a8c4f4f57b4556c2d09cd07545799c83f405b5a7b",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

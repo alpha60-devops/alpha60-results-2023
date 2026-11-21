@@ -6,7 +6,7 @@
     "wikidata_id": "Q109875642",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Idol_(TV_series)"
   },
-  "coverage_sha256": "268eb0b9719fc9bd687b0e0d49fb11ded50ff4356af86bd89ed791c0c802b305",
+  "coverage_sha256": "2547459eee10bb3da9bbe4a70cd4d2032ef4e7c9740d4c4a6be47b5a4340af69",
   "generated_at": "2026-08-31T20:44:12.073155+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/idol-101-data-lt-1080p.webp": "380bfa0d13b370ddf3fd466b97778dfbc47b878ddea2d178b84883e9bd9f795c",
     "docs/itemized/figures/idol-101-downloads-by-day-day.svg": "efc59532a171dea85100114e80cb3e0564dcbe607709722e998a064d4848572e",
     "docs/itemized/figures/idol-101-downloads-by-week-idol-101-week.svg": "6a955f084452979cc2fd87cf629e7b33384e647a7ecc7eb8c5433939080ada0e",
-    "docs/itemized/idol-101-sample-cache-audit.md": "5e4ad702f898395a65ea6072cd49acf5b71ee3aba8e1e5685ea4a018a3dc5b1c",
+    "docs/itemized/idol-101-sample-cache-audit.md": "da38ba26a5104ae8a9069283198c975173276c19ade0b4b17cde4c13d90196f4",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

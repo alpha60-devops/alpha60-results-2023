@@ -6,7 +6,7 @@
     "wikidata_id": "Q55436290",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Barbie_(film)"
   },
-  "coverage_sha256": "54a1764fd5921ead81f9ac23075e8c5c02f556a3fabde291a273e67547306fec",
+  "coverage_sha256": "57c21f5b48faa829a2dd38f69ee155d2ef4ffbf1aea83296ef45e914c8cbc72c",
   "generated_at": "2026-08-31T16:33:02.467319+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "barbie",
   "published_files": {
     "data/csv/bytes/barbie-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "222c7d0c64aa7aed4ccb6895ba2eb6a4c8f2c55c2097e974d23a5a3e01874755",
-    "docs/itemized/barbie-sample-cache-audit.md": "c7c54a98740bdd288c56e8b8886962c39027ea68f5d19b1ad99fa25b2997af10",
+    "docs/itemized/barbie-sample-cache-audit.md": "5a73f941f2f9545850e3c25c76af382d4af0433fb470516cfc09663b1eb71b86",
     "docs/itemized/figures/barbie-carto-4k.webp": "ca04e2741a9e51b08a6f75adeecb32267ef1fe24a104bb3b48bb716f9f29b4b8",
     "docs/itemized/figures/barbie-carto.png": "9c5132db6cf76df05054c9ba7b39b222e95a3fe7badaca35fdc9f1172f79f17b",
     "docs/itemized/figures/barbie-cumulative-detail-btiha-itemized-by-bytes.svg": "ea6748fec3639fb0979ebab58af827bf7348c580d207c7e4377b12e72286bb64",

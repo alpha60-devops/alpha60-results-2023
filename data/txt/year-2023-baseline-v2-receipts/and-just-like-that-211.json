@@ -6,7 +6,7 @@
     "wikidata_id": "Q107272501",
     "wikipedia_url": "https://en.wikipedia.org/wiki/And_Just_Like_That..."
   },
-  "coverage_sha256": "c9bce71948c2ea5a2639e58a56e084dd7116d2b74fc5c14ad342735c6ffa19ea",
+  "coverage_sha256": "bacac6de818c218c577e6a98240a1867fe070ab6028a481c71a37f916d7438bd",
   "generated_at": "2026-09-10T03:19:29.405847+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "and-just-like-that-211",
   "published_files": {
     "data/csv/bytes/and-just-like-that-211-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "7c3beda376b5b45d4dc6e5f188051130bdd4905b5d9ad08ddfca6bcaf7cffa64",
-    "docs/itemized/and-just-like-that-211-sample-cache-audit.md": "dfdf895f49f7fe5beaa749a9e2d739219bf00bb9438e6ea3964d48d89a2f2d42",
+    "docs/itemized/and-just-like-that-211-sample-cache-audit.md": "4dcad0cd090ce90d0109cbc3a1bf9294212b9316870f13d6d06a7690d9756327",
     "docs/itemized/figures/and-just-like-that-211-carto-4k.webp": "61eb88bf254e3585b667e2901b10abb292f798d40443eee2c82a054a3e200246",
     "docs/itemized/figures/and-just-like-that-211-carto.png": "8f0fab45bd55171e126b27b4439a04400ef5e637c47db0679fbdd177224f0553",
     "docs/itemized/figures/and-just-like-that-211-cumulative-detail-btiha-itemized-by-bytes.svg": "4c1d67568359462e4eccb80f65a94974077193215cd6016c6eff5655f3030c70",

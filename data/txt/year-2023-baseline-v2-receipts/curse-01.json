@@ -6,7 +6,7 @@
     "wikidata_id": "Q104881913",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Curse_(American_TV_series)"
   },
-  "coverage_sha256": "91ee9599eb4eb571bc28245b26992dcb96ab1c7029844e474b6c31b1ad536cbe",
+  "coverage_sha256": "3602e38aeeb0300dfe9f5fdec2efd22cfc54e78c838c2c4ab244de210396e0ef",
   "generated_at": "2026-08-31T19:13:01.954212+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "curse-01",
   "published_files": {
     "data/csv/bytes/curse-01-cumulative-detail.2023-btiha-itemized-by-bytes.csv": "0a4deddbb9996f98c3b18bc9168f0f7a511022cf53752457df08c66e2c254300",
-    "docs/itemized/curse-01-sample-cache-audit.md": "e548a61b1e22f78444d290ab8d59da30ee98eab47e33e6f59d9ccc47547b690a",
+    "docs/itemized/curse-01-sample-cache-audit.md": "cb8a7bd70d17b9b152c6f15e254e26a263b1a465a4c9267a59dd2d6811898985",
     "docs/itemized/figures/curse-01-carto-4k.webp": "776e5aa3872ab0f3b135a5ebd6e620e251b9bd14c151bf44521addef3488d7a1",
     "docs/itemized/figures/curse-01-carto.png": "03467f5f8ecd55337bc25553e4d0072282c2f42bbf9d5c181168175407879a3a",
     "docs/itemized/figures/curse-01-cumulative-detail-btiha-itemized-by-bytes.svg": "46953916135d1d6cf3cf2d1e2d14de033794c906cb36ef2d12478fbb59ac6493",

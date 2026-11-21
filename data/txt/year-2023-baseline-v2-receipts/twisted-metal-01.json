@@ -6,7 +6,7 @@
     "wikidata_id": "Q112223638",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Twisted_Metal_(TV_series)"
   },
-  "coverage_sha256": "45dcb6413a1a8e01683a259ebba7872c6f64ccf343f187d9ad12f73d818235e5",
+  "coverage_sha256": "b9f89b160f5333d8c903d9a18197c66a7272df914099a22043e383ad72f22c7e",
   "generated_at": "2026-09-01T00:04:03.172971+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/twisted-metal-01-data-lt-1080p.webp": "58fa41326d3bd72904cfbbcfe0d2f554dc2aa3751288f2b9291123016f5446ff",
     "docs/itemized/figures/twisted-metal-01-downloads-by-day-day.svg": "1167a464fea5ab8700b1b33fbe5e7ca81e23e20fe4226cc1476e4152a3defa4a",
     "docs/itemized/figures/twisted-metal-01-downloads-by-week-twisted-metal-01-week.svg": "6f1181ddc8701dff4e895880ab978602a09ab152ae3d0131aba6682a8f019ca1",
-    "docs/itemized/twisted-metal-01-sample-cache-audit.md": "f174b2148d67f5590b1557ce80a3404d88c29fafc16ede549543912a89d50524",
+    "docs/itemized/twisted-metal-01-sample-cache-audit.md": "c8af77c0bff9da7a394b188c51fd56c31c28fec64d0cf5558c8143f94dd13f6f",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

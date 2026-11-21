@@ -6,7 +6,7 @@
     "wikidata_id": "Q104007235",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Only_Murders_in_the_Building"
   },
-  "coverage_sha256": "bb652242392d18dccb7e1d688d425dd0909785437ea426f8a59129c7ece3bf95",
+  "coverage_sha256": "7c4ce833ee6b92229bd81e096b7576168e1fa2d12649e0e92c4c164a92f95a84",
   "generated_at": "2026-08-31T21:22:53.892091+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/only-murders-in-the-building-301-data-lt-1080p.webp": "77379409c4dee5ad7a1a5ad33fb6e12675bec4a65542794d393eb42bd4535104",
     "docs/itemized/figures/only-murders-in-the-building-301-downloads-by-day-day.svg": "ea78de95ba52fa720ade68b4b19e6cfae52e64e3e84c4839b4201729f355fd20",
     "docs/itemized/figures/only-murders-in-the-building-301-downloads-by-week-only-murders-in-the-building-301-week.svg": "eb06fc982badfa1056ca79d403374517ce39d05450f4ec930add7071cb6c4148",
-    "docs/itemized/only-murders-in-the-building-301-sample-cache-audit.md": "a5d883e42ef680217cd957ad34d21eab674c39bb276bccc3e890828d0817896d",
+    "docs/itemized/only-murders-in-the-building-301-sample-cache-audit.md": "80a21c60d667cc179db896fe80858b00863f1d998854117c6fbb8cbf1eb9cd9c",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

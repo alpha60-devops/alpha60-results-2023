@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-31T06:28:23Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/beacon-23-101.xz`
 - Hour directories: 2476
-- Zero-length sample files: 1
 - Other unparsable sample files: 0
 - Hourly discontinuities: 2 (27 missing hours)
 - Missing days: 0
@@ -39,9 +38,12 @@ before writing the file, or a sampling host whose disk filled
 before the write completed. Caching proceeded past every file
 listed here.
 
-### Zero-length sample files
-
-- `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/beacon-23-101.xz/2023-12-17-at-11-03.tar.xz`
+<details style="margin-bottom: 1rem;">
+<summary>Zero-length sample files (1)</summary>
+<ul>
+<li><code>/run/media/bkoz/gold/src/alpha60-samples-raw.gold/beacon-23-101.xz/2023-12-17-at-11-03.tar.xz</code></li>
+</ul>
+</details>
 
 ### Sample archive discontinuities
 

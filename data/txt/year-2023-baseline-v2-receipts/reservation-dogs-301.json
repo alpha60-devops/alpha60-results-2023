@@ -6,7 +6,7 @@
     "wikidata_id": "Q104902493",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Reservation_Dogs"
   },
-  "coverage_sha256": "a12585bae6caa9026c8fc87b3f4c18025553045e2de77cf0fdbf1941dd8672d8",
+  "coverage_sha256": "73e463b76a36b5e94cb5dbca343f783df06a493d5caa8eb9904ce19d03e787b7",
   "generated_at": "2026-08-31T23:05:19.621723+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/reservation-dogs-301-data-lt-1080p.webp": "e295f378f59cba97c03c3820cddceeb97759d060ac1b3d6a658a38c086171c12",
     "docs/itemized/figures/reservation-dogs-301-downloads-by-day-day.svg": "6a4382271e6b787c7353b405b80c3f80f9c961d81e9375dc10ad267e45bd52d8",
     "docs/itemized/figures/reservation-dogs-301-downloads-by-week-reservation-dogs-301-week.svg": "a6d202663f9bbf2320495b9847482d5eb1ae0e10caa99f58cb1b86ada2761ef7",
-    "docs/itemized/reservation-dogs-301-sample-cache-audit.md": "26035001f6a359021890df8a7d2bf52af7c233d93cc473a7ae6cfbac9dc95a6f",
+    "docs/itemized/reservation-dogs-301-sample-cache-audit.md": "827bbafc3156e6e7cdaf378d005a0fa07bc96c0936142f4b6b1925d1a5b4f7ba",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {
