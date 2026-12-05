@@ -24,6 +24,8 @@ project.
 
 ## 2023 Results
 
+{% include year-2023-annual-graph.html %}
+
 - 71 Media Objects
 {% capture media_objects %}{% include year-2023-0-media-objects.txt %}{% endcapture %}{{ media_objects | replace: '.md)', '.html)' }}
 
