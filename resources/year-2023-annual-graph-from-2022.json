@@ -1,0 +1,876 @@
+{
+  "schema": "alpha60.annual-graph-continuation/1",
+  "year": 2023,
+  "source_year": 2022,
+  "source_revision": "13773541841e045be009f69ed41279f1e7a96208",
+  "input_sha256": "3fb960f4e1665f64ce417c3725bf0da2201acb9e6d4163a8557cc290a1796f5c",
+  "week_fields": [
+    "week_of_year",
+    "sample_week",
+    "downloaders"
+  ],
+  "series": {
+    "andor-101": {
+      "title": "Andor (andor-101)",
+      "audit": "docs/itemized/andor-101-sample-cache-audit.md",
+      "weekly_product": "data/json/andor-101-week.json",
+      "weekly_blob": "7ff0946e5cd55937e0950cf6e7d2042820605a03",
+      "weeks": [
+        [
+          1,
+          16,
+          11602493
+        ],
+        [
+          2,
+          17,
+          11924125
+        ],
+        [
+          3,
+          18,
+          12231085
+        ],
+        [
+          4,
+          19,
+          12547793
+        ],
+        [
+          5,
+          20,
+          12865428
+        ],
+        [
+          6,
+          21,
+          13169293
+        ],
+        [
+          7,
+          22,
+          13488549
+        ],
+        [
+          8,
+          23,
+          13796404
+        ],
+        [
+          9,
+          24,
+          14102187
+        ],
+        [
+          10,
+          25,
+          14417671
+        ],
+        [
+          11,
+          26,
+          14734586
+        ]
+      ]
+    },
+    "andor-112": {
+      "title": "Andor (andor-112)",
+      "audit": "docs/itemized/andor-112-sample-cache-audit.md",
+      "weekly_product": "data/json/andor-112-week.json",
+      "weekly_blob": "513302e938af0bf421f81b2ad33e85b6caa663de",
+      "weeks": [
+        [
+          1,
+          7,
+          2863768
+        ],
+        [
+          2,
+          8,
+          3076051
+        ],
+        [
+          3,
+          9,
+          3355525
+        ],
+        [
+          4,
+          10,
+          3632977
+        ],
+        [
+          5,
+          11,
+          3720210
+        ],
+        [
+          6,
+          12,
+          3918495
+        ],
+        [
+          7,
+          13,
+          4162553
+        ],
+        [
+          8,
+          14,
+          4401002
+        ],
+        [
+          9,
+          15,
+          4636363
+        ]
+      ]
+    },
+    "archer-1308": {
+      "title": "Archer",
+      "audit": "docs/itemized/archer-1308-sample-cache-audit.md",
+      "weekly_product": "data/json/archer-1308-week.json",
+      "weekly_blob": "2a9c686e8289040e1941fc31b616b11a23ba8950",
+      "weeks": [
+        [
+          1,
+          13,
+          765876
+        ],
+        [
+          2,
+          14,
+          807926
+        ],
+        [
+          3,
+          15,
+          847063
+        ]
+      ]
+    },
+    "atlanta-410": {
+      "title": "Atlanta (atlanta-410)",
+      "audit": "docs/itemized/atlanta-410-sample-cache-audit.md",
+      "weekly_product": "data/json/atlanta-410-week.json",
+      "weekly_blob": "d402c7f0c05fe55f9aca759f3c07d5d39b2c5af8",
+      "weeks": [
+        [
+          1,
+          9,
+          691481
+        ],
+        [
+          2,
+          10,
+          755125
+        ]
+      ]
+    },
+    "enola-holmes-2": {
+      "title": "Enola Holmes",
+      "audit": "docs/itemized/enola-holmes-2-sample-cache-audit.md",
+      "weekly_product": "data/json/enola-holmes-2-week.json",
+      "weekly_blob": "a0b7f5d1ca6bf47a1c1b7693d55b19bb4931717e",
+      "weeks": [
+        [
+          1,
+          10,
+          5205147
+        ],
+        [
+          2,
+          11,
+          5495025
+        ],
+        [
+          3,
+          12,
+          5758455
+        ],
+        [
+          4,
+          13,
+          6041230
+        ],
+        [
+          5,
+          14,
+          6292872
+        ],
+        [
+          6,
+          15,
+          6532815
+        ]
+      ]
+    },
+    "glass-onion": {
+      "title": "Knives Out: Glass Onion",
+      "audit": "docs/itemized/glass-onion-sample-cache-audit.md",
+      "weekly_product": "data/json/glass-onion-week.json",
+      "weekly_blob": "74f7b012c347bb17ff0400760268e8fbd0213e0d",
+      "weeks": [
+        [
+          1,
+          3,
+          4639650
+        ],
+        [
+          2,
+          4,
+          5494478
+        ],
+        [
+          3,
+          5,
+          6186937
+        ],
+        [
+          4,
+          6,
+          6834332
+        ],
+        [
+          5,
+          7,
+          7358693
+        ],
+        [
+          6,
+          8,
+          7821775
+        ],
+        [
+          7,
+          9,
+          8242163
+        ],
+        [
+          8,
+          10,
+          8585673
+        ],
+        [
+          9,
+          11,
+          8948124
+        ],
+        [
+          10,
+          12,
+          9287975
+        ],
+        [
+          11,
+          13,
+          9611276
+        ]
+      ]
+    },
+    "house-of-the-dragon-101": {
+      "title": "House of the Dragon (house-of-the-dragon-101)",
+      "audit": "docs/itemized/house-of-the-dragon-101-sample-cache-audit.md",
+      "weekly_product": "data/json/house-of-the-dragon-101-week.json",
+      "weekly_blob": "24c6278e0ece34288173ee3ae943e7d0567ce490",
+      "weeks": [
+        [
+          1,
+          20,
+          16310445
+        ],
+        [
+          2,
+          21,
+          16605456
+        ],
+        [
+          3,
+          22,
+          16917006
+        ],
+        [
+          4,
+          23,
+          17219446
+        ],
+        [
+          5,
+          24,
+          17533990
+        ],
+        [
+          6,
+          25,
+          17836806
+        ],
+        [
+          7,
+          26,
+          18137213
+        ],
+        [
+          8,
+          27,
+          18427506
+        ]
+      ]
+    },
+    "house-of-the-dragon-110": {
+      "title": "House of the Dragon (house-of-the-dragon-110)",
+      "audit": "docs/itemized/house-of-the-dragon-110-sample-cache-audit.md",
+      "weekly_product": "data/json/house-of-the-dragon-110-week.json",
+      "weekly_blob": "f40df520f23e459d70517dae8b946111e1582307",
+      "weeks": [
+        [
+          2,
+          12,
+          10069876
+        ],
+        [
+          3,
+          13,
+          10495637
+        ],
+        [
+          4,
+          14,
+          10894429
+        ],
+        [
+          5,
+          15,
+          10965575
+        ],
+        [
+          6,
+          16,
+          11042916
+        ],
+        [
+          7,
+          17,
+          11406589
+        ],
+        [
+          8,
+          18,
+          11759260
+        ],
+        [
+          9,
+          19,
+          12082979
+        ],
+        [
+          10,
+          20,
+          12405859
+        ],
+        [
+          11,
+          21,
+          12740986
+        ],
+        [
+          12,
+          22,
+          13081036
+        ],
+        [
+          13,
+          23,
+          13383062
+        ],
+        [
+          14,
+          24,
+          13680988
+        ],
+        [
+          15,
+          25,
+          14006466
+        ],
+        [
+          16,
+          26,
+          14316316
+        ]
+      ]
+    },
+    "kindred-01": {
+      "title": "Kindred",
+      "audit": "docs/itemized/kindred-01-sample-cache-audit.md",
+      "weekly_product": "data/json/kindred-01-week.json",
+      "weekly_blob": "176d8309ede5ecd822d8b895f4f020251b75bb89",
+      "weeks": [
+        [
+          1,
+          4,
+          422304
+        ],
+        [
+          2,
+          5,
+          523657
+        ],
+        [
+          3,
+          6,
+          626316
+        ],
+        [
+          4,
+          7,
+          734264
+        ],
+        [
+          5,
+          8,
+          846448
+        ],
+        [
+          6,
+          9,
+          971906
+        ],
+        [
+          7,
+          10,
+          1098075
+        ]
+      ]
+    },
+    "peripheral-101": {
+      "title": "The Peripheral (peripheral-101)",
+      "audit": "docs/itemized/peripheral-101-sample-cache-audit.md",
+      "weekly_product": "data/json/peripheral-101-week.json",
+      "weekly_blob": "6d5d4a6b1496fe1cca90a36f2285a929a822055a",
+      "weeks": [
+        [
+          1,
+          12,
+          5128793
+        ],
+        [
+          2,
+          13,
+          5316582
+        ],
+        [
+          3,
+          14,
+          5511100
+        ],
+        [
+          4,
+          15,
+          5693934
+        ],
+        [
+          5,
+          16,
+          5863630
+        ],
+        [
+          6,
+          17,
+          6035482
+        ]
+      ]
+    },
+    "peripheral-108": {
+      "title": "The Peripheral (peripheral-108)",
+      "audit": "docs/itemized/peripheral-108-sample-cache-audit.md",
+      "weekly_product": "data/json/peripheral-108-week.json",
+      "weekly_blob": "080153a1660201160f5d1ae95cbf582ac4b65c03",
+      "weeks": [
+        [
+          1,
+          6,
+          2616353
+        ],
+        [
+          2,
+          7,
+          2914949
+        ],
+        [
+          3,
+          8,
+          3207567
+        ],
+        [
+          4,
+          9,
+          3488605
+        ],
+        [
+          5,
+          10,
+          3754340
+        ],
+        [
+          6,
+          11,
+          4004797
+        ]
+      ]
+    },
+    "prey": {
+      "title": "Prey",
+      "audit": "docs/itemized/prey-sample-cache-audit.md",
+      "weekly_product": "data/json/prey-week.json",
+      "weekly_blob": "977df0166cbfe8571bd27be946147483ba420c53",
+      "weeks": [
+        [
+          1,
+          23,
+          22880840
+        ],
+        [
+          2,
+          24,
+          23343450
+        ],
+        [
+          3,
+          25,
+          23802516
+        ],
+        [
+          4,
+          26,
+          24257205
+        ]
+      ]
+    },
+    "rings-of-power-101": {
+      "title": "Rings of Power (rings-of-power-101)",
+      "audit": "docs/itemized/rings-of-power-101-sample-cache-audit.md",
+      "weekly_product": "data/json/rings-of-power-101-week.json",
+      "weekly_blob": "9dfbb8caa8aadc44c16cae5ec196483aeaeba083",
+      "weeks": [
+        [
+          1,
+          19,
+          17049702
+        ],
+        [
+          2,
+          20,
+          17346986
+        ],
+        [
+          3,
+          21,
+          17630770
+        ],
+        [
+          4,
+          22,
+          17939468
+        ],
+        [
+          5,
+          23,
+          18231792
+        ],
+        [
+          6,
+          24,
+          18533987
+        ],
+        [
+          7,
+          25,
+          18838539
+        ],
+        [
+          8,
+          26,
+          19137156
+        ]
+      ]
+    },
+    "rings-of-power-108": {
+      "title": "Rings of Power (rings-of-power-108)",
+      "audit": "docs/itemized/rings-of-power-108-sample-cache-audit.md",
+      "weekly_product": "data/json/rings-of-power-108-week.json",
+      "weekly_blob": "0c6daed9571cf079042933413bd37bdeb231811b",
+      "weeks": [
+        [
+          1,
+          13,
+          8093695
+        ],
+        [
+          2,
+          14,
+          8415876
+        ],
+        [
+          3,
+          15,
+          8716348
+        ]
+      ]
+    },
+    "sandman-01": {
+      "title": "Sandman",
+      "audit": "docs/itemized/sandman-01-sample-cache-audit.md",
+      "weekly_product": "data/json/sandman-01-week.json",
+      "weekly_blob": "4139e7c727ba91a8bba1d641ecb51ee0ab8e6621",
+      "weeks": [
+        [
+          1,
+          23,
+          14225270
+        ],
+        [
+          2,
+          24,
+          14599388
+        ],
+        [
+          3,
+          25,
+          14985518
+        ],
+        [
+          4,
+          26,
+          15394437
+        ]
+      ]
+    },
+    "tales-of-the-jedi-01": {
+      "title": "Star Wars: Tales of the Jedi",
+      "audit": "docs/itemized/tales-of-the-jedi-01-sample-cache-audit.md",
+      "weekly_product": "data/json/tales-of-the-jedi-01-week.json",
+      "weekly_blob": "8ed125c76ff2b737c00a1f72fb1d647551f2be33",
+      "weeks": [
+        [
+          1,
+          11,
+          1298413
+        ],
+        [
+          2,
+          12,
+          1378420
+        ],
+        [
+          3,
+          13,
+          1463672
+        ],
+        [
+          4,
+          14,
+          1548323
+        ],
+        [
+          5,
+          15,
+          1632127
+        ],
+        [
+          6,
+          16,
+          1708819
+        ]
+      ]
+    },
+    "walking-dead-1124": {
+      "title": "The Walking Dead",
+      "audit": "docs/itemized/walking-dead-1124-sample-cache-audit.md",
+      "weekly_product": "data/json/walking-dead-1124-week.json",
+      "weekly_blob": "93f11e23a8be4ad687d9e1a763ef964fa403f181",
+      "weeks": [
+        [
+          1,
+          7,
+          2401761
+        ],
+        [
+          2,
+          8,
+          2606506
+        ],
+        [
+          3,
+          9,
+          2824287
+        ],
+        [
+          4,
+          10,
+          3041057
+        ]
+      ]
+    },
+    "wednesday-01": {
+      "title": "Wednesday",
+      "audit": "docs/itemized/wednesday-01-sample-cache-audit.md",
+      "weekly_product": "data/json/wednesday-01-week.json",
+      "weekly_blob": "2bcfb2b6232e4eebe3822539bffe4ffdffa86ab5",
+      "weeks": [
+        [
+          1,
+          7,
+          9458531
+        ],
+        [
+          2,
+          8,
+          10344635
+        ],
+        [
+          3,
+          9,
+          11170012
+        ],
+        [
+          4,
+          10,
+          11989847
+        ],
+        [
+          5,
+          11,
+          12685141
+        ],
+        [
+          6,
+          12,
+          13300409
+        ],
+        [
+          7,
+          13,
+          13896775
+        ],
+        [
+          8,
+          14,
+          14449011
+        ],
+        [
+          9,
+          15,
+          14979091
+        ],
+        [
+          10,
+          16,
+          15478551
+        ],
+        [
+          11,
+          17,
+          15931874
+        ],
+        [
+          12,
+          18,
+          16386238
+        ],
+        [
+          13,
+          19,
+          16808820
+        ],
+        [
+          14,
+          20,
+          17232942
+        ],
+        [
+          15,
+          21,
+          17654277
+        ],
+        [
+          16,
+          22,
+          18054480
+        ],
+        [
+          17,
+          23,
+          18461293
+        ],
+        [
+          18,
+          24,
+          18861641
+        ],
+        [
+          19,
+          25,
+          19243323
+        ],
+        [
+          20,
+          26,
+          19608427
+        ]
+      ]
+    },
+    "witcher-blood-origin-01": {
+      "title": "The Witcher Blood Origin",
+      "audit": "docs/itemized/witcher-blood-origin-01-sample-cache-audit.md",
+      "weekly_product": "data/json/witcher-blood-origin-01-week.json",
+      "weekly_blob": "195404c787dbf35433fdd370e78e7a21e0c38aca",
+      "weeks": [
+        [
+          1,
+          2,
+          1444291
+        ],
+        [
+          2,
+          3,
+          1893661
+        ],
+        [
+          3,
+          4,
+          2272456
+        ],
+        [
+          4,
+          5,
+          2615986
+        ],
+        [
+          5,
+          6,
+          2956286
+        ],
+        [
+          6,
+          7,
+          3270039
+        ],
+        [
+          7,
+          8,
+          3571790
+        ],
+        [
+          8,
+          9,
+          3854907
+        ],
+        [
+          9,
+          10,
+          4119213
+        ]
+      ]
+    }
+  }
+}

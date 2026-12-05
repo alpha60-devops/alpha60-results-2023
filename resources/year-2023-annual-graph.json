@@ -1,10 +1,10 @@
 {
   "schema": "alpha60.results-annual-graph/1",
   "year": 2023,
-  "source_revision": "d9119b1aff9113f8ee8ded28edbdcb6bb057c748",
-  "input_sha256": "7ea1a8dee5f28009c5feee66cdda28be4a6863c3c78d0cc8665354d140ad3310",
+  "source_revision": "27b0da2079f42c6a64926df29d64fce43a457a93",
+  "input_sha256": "94ea022f7b61aa4bd0ac043c46928e41e73157e6e70ee2bd87cabb7bd9cbfc4f",
   "generator_sha256": {
-    "annual_results_graph.py": "0c1b0be8659eda7fceea29e874837b787450e73d7eccec21a7828ad768d431dd",
+    "annual_results_graph.py": "1b81f19dea87695ead8505018a1bd4b1ba4448bad286d31a200fef52d4c62454",
     "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
     "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
     "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
@@ -42,7 +42,7 @@
       50000000
     ]
   },
-  "observations": 959,
+  "observations": 1101,
   "coverage": {
     "ahsoka-101": {
       "audit": "docs/itemized/ahsoka-101-sample-cache-audit.html",
@@ -540,6 +540,155 @@
       "weeks": 10,
       "first_week": 10,
       "last_week": 19
+    },
+    "andor-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/andor-101-sample-cache-audit.html",
+      "title": "Andor (andor-101)",
+      "weeks": 11,
+      "first_week": 1,
+      "last_week": 11
+    },
+    "andor-112": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/andor-112-sample-cache-audit.html",
+      "title": "Andor (andor-112)",
+      "weeks": 9,
+      "first_week": 1,
+      "last_week": 9
+    },
+    "archer-1308": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/archer-1308-sample-cache-audit.html",
+      "title": "Archer",
+      "weeks": 3,
+      "first_week": 1,
+      "last_week": 3
+    },
+    "atlanta-410": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/atlanta-410-sample-cache-audit.html",
+      "title": "Atlanta (atlanta-410)",
+      "weeks": 2,
+      "first_week": 1,
+      "last_week": 2
+    },
+    "enola-holmes-2": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/enola-holmes-2-sample-cache-audit.html",
+      "title": "Enola Holmes",
+      "weeks": 6,
+      "first_week": 1,
+      "last_week": 6
+    },
+    "glass-onion": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/glass-onion-sample-cache-audit.html",
+      "title": "Knives Out: Glass Onion",
+      "weeks": 11,
+      "first_week": 1,
+      "last_week": 11
+    },
+    "house-of-the-dragon-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/house-of-the-dragon-101-sample-cache-audit.html",
+      "title": "House of the Dragon (house-of-the-dragon-101)",
+      "weeks": 8,
+      "first_week": 1,
+      "last_week": 8
+    },
+    "house-of-the-dragon-110": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/house-of-the-dragon-110-sample-cache-audit.html",
+      "title": "House of the Dragon (house-of-the-dragon-110)",
+      "weeks": 15,
+      "first_week": 2,
+      "last_week": 16
+    },
+    "kindred-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/kindred-01-sample-cache-audit.html",
+      "title": "Kindred",
+      "weeks": 7,
+      "first_week": 1,
+      "last_week": 7
+    },
+    "peripheral-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/peripheral-101-sample-cache-audit.html",
+      "title": "The Peripheral (peripheral-101)",
+      "weeks": 6,
+      "first_week": 1,
+      "last_week": 6
+    },
+    "peripheral-108": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/peripheral-108-sample-cache-audit.html",
+      "title": "The Peripheral (peripheral-108)",
+      "weeks": 6,
+      "first_week": 1,
+      "last_week": 6
+    },
+    "prey": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/prey-sample-cache-audit.html",
+      "title": "Prey",
+      "weeks": 4,
+      "first_week": 1,
+      "last_week": 4
+    },
+    "rings-of-power-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/rings-of-power-101-sample-cache-audit.html",
+      "title": "Rings of Power (rings-of-power-101)",
+      "weeks": 8,
+      "first_week": 1,
+      "last_week": 8
+    },
+    "rings-of-power-108": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/rings-of-power-108-sample-cache-audit.html",
+      "title": "Rings of Power (rings-of-power-108)",
+      "weeks": 3,
+      "first_week": 1,
+      "last_week": 3
+    },
+    "sandman-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/sandman-01-sample-cache-audit.html",
+      "title": "Sandman",
+      "weeks": 4,
+      "first_week": 1,
+      "last_week": 4
+    },
+    "tales-of-the-jedi-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/tales-of-the-jedi-01-sample-cache-audit.html",
+      "title": "Star Wars: Tales of the Jedi",
+      "weeks": 6,
+      "first_week": 1,
+      "last_week": 6
+    },
+    "walking-dead-1124": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/walking-dead-1124-sample-cache-audit.html",
+      "title": "The Walking Dead",
+      "weeks": 4,
+      "first_week": 1,
+      "last_week": 4
+    },
+    "wednesday-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/wednesday-01-sample-cache-audit.html",
+      "title": "Wednesday",
+      "weeks": 20,
+      "first_week": 1,
+      "last_week": 20
+    },
+    "witcher-blood-origin-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2022/docs/itemized/witcher-blood-origin-01-sample-cache-audit.html",
+      "title": "The Witcher Blood Origin",
+      "weeks": 9,
+      "first_week": 1,
+      "last_week": 9
+    }
+  },
+  "sources": {
+    "2023": {
+      "revision": "27b0da2079f42c6a64926df29d64fce43a457a93",
+      "input_sha256": "7ea1a8dee5f28009c5feee66cdda28be4a6863c3c78d0cc8665354d140ad3310",
+      "series": 71,
+      "observations": 959
+    },
+    "2022": {
+      "revision": "13773541841e045be009f69ed41279f1e7a96208",
+      "input_sha256": "3fb960f4e1665f64ce417c3725bf0da2201acb9e6d4163a8557cc290a1796f5c",
+      "snapshot": "resources/year-2023-annual-graph-from-2022.json",
+      "snapshot_sha256": "042d3fb5f86d329f38089a41f28080068b364056806bff72fe6f1810a5cd8849",
+      "series": 19,
+      "observations": 142
     }
   }
 }
