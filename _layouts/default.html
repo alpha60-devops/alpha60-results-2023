@@ -97,6 +97,11 @@ a:focus {
 
   <!-- The landmark wraps where the markdown content gets injected -->
   <main>
+  {% if page.url contains '/docs/itemized/' and page.url contains '-sample-cache-audit' %}
+  {% assign audit_key = page.url | split: '/' | last | split: '-sample-cache-audit' | first %}
+  <nav data-collection-audit aria-label="Related results"><a href="https://alpha60-devops.github.io/alpha60-results/docs/media-object-search.html?q={{ audit_key | url_encode }}">Find this sample across Alpha60 results</a></nav>
+  <script defer src="https://alpha60-devops.github.io/alpha60-results/resources/collection-audit-links.js"></script>
+  {% endif %}
   {{ content }}
   </main>
 
