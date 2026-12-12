@@ -12,6 +12,7 @@ function bindAnnualGraph(figure, panel, groups) {
   const left = Number(panel.dataset.plotLeft);
   const right = Number(panel.dataset.plotRight);
   const lastWeek = Number(figure.dataset.lastWeek);
+  const v2 = figure.dataset.kusamaPicker === 'v2';
   const formatCount = new Intl.NumberFormat();
   const series = new Map(groups.map(group => [group.dataset.collectionKey, group]));
   const observations = new Map();
@@ -30,6 +31,7 @@ function bindAnnualGraph(figure, panel, groups) {
   let selectedKey = '';
   let selectedWeek;
   let tap;
+  let mouseSeries;
 
   function counts(key) {
     if (!observations.has(key)) {
@@ -83,6 +85,7 @@ function bindAnnualGraph(figure, panel, groups) {
   }
 
   function choose(key, week) {
+    mouseSeries = undefined;
     selectedKey = key;
     selectedWeek = key ? (week ?? Array.from(counts(key).keys()).at(-1)) : undefined;
     inspect(key, selectedWeek);
@@ -111,14 +114,51 @@ function bindAnnualGraph(figure, panel, groups) {
       clearSelection();
   });
 
-  function pointedObservation(event) {
+  function retainedWeek(event, week) {
+    const pointer = new DOMPoint(event.clientX, event.clientY);
+    const title = mouseSeries.title;
+    if (title && pointer.x >= title.left && pointer.x <= title.right &&
+        pointer.y >= title.top && pointer.y <= title.bottom) return activeWeek;
+    mouseSeries.title = undefined;
+
+    let best = 10, nearWeek;
+    for (const dot of mouseSeries.dots) {
+      const center = new DOMPoint(dot.cx.baseVal.value, dot.cy.baseVal.value).matrixTransform(dot.getScreenCTM());
+      const distance = Math.hypot(pointer.x - center.x, pointer.y - center.y);
+      if (distance <= best) { best = distance; nearWeek = Number(dot.dataset.week); }
+    }
+    if (nearWeek !== undefined) return nearWeek;
+    for (const line of mouseSeries.lines) {
+      // In local stroke coordinates v1 reaches half the painted width on either
+      // side. One full width doubles the screen distance at the current scale.
+      const local = pointer.matrixTransform(line.getScreenCTM().inverse());
+      const reach = parseFloat(getComputedStyle(line).strokeWidth);
+      const points = line.points;
+      for (let i = 1; i < points.numberOfItems; ++i) {
+        const a = points.getItem(i - 1), b = points.getItem(i);
+        const dx = b.x - a.x, dy = b.y - a.y;
+        const along = ((local.x - a.x) * dx + (local.y - a.y) * dy) / (dx * dx + dy * dy || 1);
+        const t = Math.max(0, Math.min(1, along));
+        if (Math.hypot(local.x - a.x - t * dx, local.y - a.y - t * dy) <= reach) return week;
+      }
+    }
+  }
+
+  function pointedObservation(event, retain = false) {
     const target = event.target.closest('.weekly-point, .series-label');
     const group = event.target.closest('.izzi-line-series');
+    const title = v2 && target?.classList.contains('series-label')
+      ? target.querySelector('text')?.getBoundingClientRect() : undefined;
     const matrix = panel.getScreenCTM();
     let week;
     if (matrix) {
       const {x, y} = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
       week = 1 + Math.round((x - left) / (right - left) * (lastWeek - 1));
+      if (retain && mouseSeries && mouseSeries.group === activeGroup) {
+        const heldWeek = retainedWeek(event, week);
+        if (heldWeek !== undefined)
+          return {key: activeGroup.dataset.collectionKey, week: heldWeek, title: mouseSeries.title};
+      }
       // Several series can occupy the same screen pixels. Resolve by distance
       // to the actual marker centers, with the pinned series winning a tie.
       const onLabel = target?.classList.contains('series-label');
@@ -132,21 +172,32 @@ function bindAnnualGraph(figure, panel, groups) {
           best = distance;
         }
       }
-      if (nearest) return {key: nearest.key, week};
+      if (nearest) return {key: nearest.key, week, title: nearest.key === group?.dataset.collectionKey ? title : undefined};
       if (x < left || x > right) week = undefined;
     }
-    return {key: group?.dataset.collectionKey,
+    return {key: group?.dataset.collectionKey, title,
       week: target ? Number(target.dataset.week ?? target.dataset.labelWeek) : week};
   }
   svg.addEventListener('pointermove', event => {
     if (event.pointerType === 'touch' || picker?.holds()) return;
-    const pointed = pointedObservation(event);
+    const mouse = v2 && event.pointerType === 'mouse';
+    const pointed = pointedObservation(event, mouse);
+    if (mouse && !pointed.key) {
+      mouseSeries = undefined;
+      inspect(selectedKey, selectedWeek);
+      return;
+    }
     const key = pointed.key || selectedKey;
     if (key) inspect(key, pointed.week ?? Array.from(counts(key).keys()).at(-1));
     else inspect('');
-    if (pointed.key) picker?.open(activeGroup, event);
+    if (mouse && activeGroup && mouseSeries?.group !== activeGroup) {
+      mouseSeries = {group: activeGroup, title: pointed.title,
+        dots: activeGroup.querySelectorAll('.weekly-point'), lines: activeGroup.querySelectorAll('polyline')};
+    }
+    if (pointed.key) picker?.open(activeGroup, event, false, pointed.title);
   });
   svg.addEventListener('pointerleave', () => {
+    mouseSeries = undefined;
     if (!picker?.holds()) inspect(selectedKey, selectedWeek);
   });
   svg.addEventListener('pointerdown', () => { tap = undefined; });
@@ -155,18 +206,18 @@ function bindAnnualGraph(figure, panel, groups) {
     tap = pointedObservation(event);
     if (tap.key) {
       inspect(tap.key, tap.week);
-      tap.opened = picker?.open(activeGroup, event);
+      tap.opened = picker?.open(activeGroup, event, false, tap.title);
       if (!tap.opened) choose(tap.key, tap.week);
     }
   });
   svg.addEventListener('click', event => {
     // A touch click may round the coordinates and focus a different series
     // under the finger. Preserve the full-precision tap for keyboard navigation.
-    const {key, week, opened} = tap || pointedObservation(event);
+    const {key, week, title, opened} = tap || pointedObservation(event);
     tap = undefined;
     if (!key || opened) return;
     inspect(key, week);
-    if (!picker?.open(activeGroup, event)) focusPoint(key, week);
+    if (!picker?.open(activeGroup, event, false, title)) focusPoint(key, week);
   });
   panel.addEventListener('focusin', event => {
     if (tap && !event.target.matches(':focus-visible')) return;
@@ -177,7 +228,8 @@ function bindAnnualGraph(figure, panel, groups) {
   const focusRegion = picker ? figure : panel;
   focusRegion.addEventListener('focusout', event => {
     const next = event.relatedTarget;
-    if (panel.contains(next) || (picker && figure.contains(next) && next.closest('.kusama-orbit'))) return;
+    if (panel.contains(next) || picker?.contains?.(next) ||
+        (picker && figure.contains(next) && next.closest('.kusama-orbit'))) return;
     choose('');
   });
   figure.addEventListener('keydown', event => {
@@ -204,10 +256,10 @@ document.querySelectorAll('[data-izzi-layout="standard"]').forEach(panel => {
   if (panel.dataset.hoverReady) return;
   const groups = [...panel.querySelectorAll('.izzi-line-series')];
   if (!groups.length) return;
-  const annual = panel.closest('[data-annual-year]');
+  const weekly = panel.closest('[data-annual-year], [data-sample-weeks]');
   panel.dataset.hoverReady = 'true';
-  if (annual) {
-    bindAnnualGraph(annual, panel, groups);
+  if (weekly) {
+    bindAnnualGraph(weekly, panel, groups);
     return;
   }
   const saved = new Map(groups.map(group => {

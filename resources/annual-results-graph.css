@@ -40,8 +40,15 @@
   opacity: 1;
   fill: red !important;
 }
-.annual-results-plot .is-active .series-label text {
+:where(:not([data-kusama-picker="v2"])) > .annual-results-plot .is-active .series-label text {
   font-size: 18pt;
+}
+[data-kusama-picker="v2"] .is-active .series-label text {
+  visibility: hidden;
+  pointer-events: none;
+}
+[data-kusama-picker="v2"] [data-hover-ready] .izzi-line-series polyline {
+  pointer-events: visibleStroke;
 }
 .annual-results-plot .weekly-point.is-inspected {
   r: 6.5px;
@@ -66,8 +73,14 @@
   color: white;
   font-size: .875rem;
 }
+.annual-results-graph[data-kusama-picker="v2"] output.at-point {
+  font-size: 1.09375rem;
+}
+[data-kusama-picker="v2"]:has(.izzi-line-series[aria-expanded="true"]) > output {
+  visibility: hidden;
+}
 
-.kusama-orbit {
+.kusama-orbit:not([data-kusama-version="v2"]) {
   position: absolute;
   z-index: 2;
   box-sizing: border-box;
@@ -78,11 +91,35 @@
   border-radius: .4rem;
   box-shadow: 0 2px 8px #0003;
 }
+.kusama-orbit[data-kusama-version="v2"] {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.kusama-orbit[data-kusama-version="v2"] svg {
+  width: 100%;
+  height: 100%;
+}
+.kusama-orbit[data-kusama-version="v2"] [role="button"] {
+  pointer-events: all;
+}
+.kusama-orbit[data-kusama-version="v2"] text {
+  paint-order: stroke;
+  stroke: white !important;
+  stroke-width: 2px !important;
+  stroke-opacity: .85 !important;
+}
 .kusama-orbit svg {
   display: block;
   max-width: none;
 }
 .kusama-orbit [role="button"] { cursor: pointer; }
+/* The open orbit marks focus on the dot and title. SVG outlines frame the
+   whole leaf, or the chart series behind it when the hub receives a press. */
+[data-kusama-picker="v2"]:has(.izzi-line-series[aria-expanded="true"]) :is(.izzi-line-series, .weekly-point):focus,
+.kusama-orbit[data-kusama-version="v2"] [role="button"]:focus,
 .kusama-orbit [role="button"]:focus-visible { outline: none; }
 .kusama-orbit [role="button"] text { pointer-events: bounding-box; }
 .kusama-orbit :is([aria-pressed="true"], [role="button"]:hover, [role="button"]:focus) circle:last-of-type {
